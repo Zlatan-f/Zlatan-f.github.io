@@ -1,220 +1,831 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
-<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'>
-<title>冠乔好物理.md</title><style type='text/css'>html {overflow-x: initial !important;}:root { --bg-color: #ffffff; --text-color: #333333; --code-block-bg-color: inherit; }
-html { font-size: 14px; background-color: var(--bg-color); color: var(--text-color); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
-body { margin: 0px; padding: 0px; height: auto; bottom: 0px; top: 0px; left: 0px; right: 0px; font-size: 1rem; line-height: 1.42857; overflow-x: hidden; background: inherit; }
-a:active, a:hover { outline: 0px; }
-.in-text-selection, ::selection { background: rgb(181, 214, 252); text-shadow: none; }
-#write { margin: 0px auto; height: auto; width: inherit; word-break: normal; word-wrap: break-word; position: relative; padding-bottom: 70px; white-space: pre-wrap; overflow-x: visible; }
-.for-image #write { padding-left: 8px; padding-right: 8px; }
-body.typora-export { padding-left: 30px; padding-right: 30px; }
-@media screen and (max-width: 500px) {
-  body.typora-export { padding-left: 0px; padding-right: 0px; }
-  .CodeMirror-sizer { margin-left: 0px !important; }
-  .CodeMirror-gutters { display: none !important; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方老师有方法 · 高中物理视频索引与讲题</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fffdf9; --line:#e6e1d8; --ink:#22201c; --ink2:#5f5a51; --ink3:#8d867a;
+  --hfr:#d97706; --qj:#db2777; --tt:#2563eb; --xmd:#7c3aed; --mhn:#059669;
 }
-.typora-export #write { margin: 0px auto; }
-#write > p:first-child, #write > ul:first-child, #write > ol:first-child, #write > pre:first-child, #write > blockquote:first-child, #write > div:first-child, #write > table:first-child { margin-top: 30px; }
-#write li > table:first-child { margin-top: -20px; }
-img { max-width: 100%; vertical-align: middle; }
-input, button, select, textarea { color: inherit; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; }
-input[type="checkbox"], input[type="radio"] { line-height: normal; padding: 0px; }
-::before, ::after, * { box-sizing: border-box; }
-#write p, #write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write div, #write pre { width: inherit; }
-#write p, #write h1, #write h2, #write h3, #write h4, #write h5, #write h6 { position: relative; }
-h1 { font-size: 2rem; }
-h2 { font-size: 1.8rem; }
-h3 { font-size: 1.6rem; }
-h4 { font-size: 1.4rem; }
-h5 { font-size: 1.2rem; }
-h6 { font-size: 1rem; }
-p { -webkit-margin-before: 1rem; -webkit-margin-after: 1rem; -webkit-margin-start: 0px; -webkit-margin-end: 0px; }
-.typora-export p { white-space: normal; }
-.mathjax-block { margin-top: 0px; margin-bottom: 0px; -webkit-margin-before: 0rem; -webkit-margin-after: 0rem; }
-.hidden { display: none; }
-.md-blockmeta { color: rgb(204, 204, 204); font-weight: bold; font-style: italic; }
-a { cursor: pointer; }
-sup.md-footnote { padding: 2px 4px; background-color: rgba(238, 238, 238, 0.7); color: rgb(85, 85, 85); border-radius: 4px; }
-#write input[type="checkbox"] { cursor: pointer; width: inherit; height: inherit; margin: 4px 0px 0px; }
-tr { break-inside: avoid; break-after: auto; }
-thead { display: table-header-group; }
-table { border-collapse: collapse; border-spacing: 0px; width: 100%; overflow: auto; break-inside: auto; text-align: left; }
-table.md-table td { min-width: 80px; }
-.CodeMirror-gutters { border-right: 0px; background-color: inherit; }
-.CodeMirror { text-align: left; }
-.CodeMirror-placeholder { opacity: 0.3; }
-.CodeMirror pre { padding: 0px 4px; }
-.CodeMirror-lines { padding: 0px; }
-div.hr:focus { cursor: none; }
-pre { white-space: pre-wrap; }
-.CodeMirror-gutters { margin-right: 4px; }
-.md-fences { font-size: 0.9rem; display: block; break-inside: avoid; text-align: left; overflow: visible; white-space: pre; background: var(--code-block-bg-color); position: relative !important; }
-.md-diagram-panel { width: 100%; margin-top: 10px; text-align: center; padding-top: 0px; padding-bottom: 8px; overflow-x: auto; }
-.md-fences .CodeMirror.CodeMirror-wrap { top: -1.6em; margin-bottom: -1.6em; }
-.md-fences.mock-cm { white-space: pre-wrap; }
-.show-fences-line-number .md-fences { padding-left: 0px; }
-.show-fences-line-number .md-fences.mock-cm { padding-left: 40px; }
-.footnotes { opacity: 0.8; font-size: 0.9rem; padding-top: 1em; padding-bottom: 1em; }
-.footnotes + .footnotes { margin-top: -1em; }
-.md-reset { margin: 0px; padding: 0px; border: 0px; outline: 0px; vertical-align: top; background: transparent; text-decoration: none; text-shadow: none; float: none; position: static; width: auto; height: auto; white-space: nowrap; cursor: inherit; -webkit-tap-highlight-color: transparent; line-height: normal; font-weight: normal; text-align: left; box-sizing: content-box; direction: ltr; }
-li div { padding-top: 0px; }
-blockquote { margin: 1rem 0px; }
-li p, li .mathjax-block { margin: 0.5rem 0px; }
-li { margin: 0px; position: relative; }
-blockquote > :last-child { margin-bottom: 0px; }
-blockquote > :first-child { margin-top: 0px; }
-.footnotes-area { color: rgb(136, 136, 136); margin-top: 0.714rem; padding-bottom: 0.143rem; }
-@media print {
-  html, body { border: 1px solid transparent; height: 99%; break-after: avoid; break-before: avoid; }
-  .typora-export * { -webkit-print-color-adjust: exact; }
-  h1, h2, h3, h4, h5, h6 { break-after: avoid-page; orphans: 2; }
-  p { orphans: 4; }
-  html.blink-to-pdf { font-size: 13px; }
-  .typora-export #write { padding-left: 1cm; padding-right: 1cm; padding-bottom: 0px; break-after: avoid; }
-  .typora-export #write::after { height: 0px; }
-  @page { margin: 20mm 0mm; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  font-size:14px; line-height:1.6;
 }
-.footnote-line { margin-top: 0.714em; font-size: 0.7em; }
-a img, img a { cursor: pointer; }
-pre.md-meta-block { font-size: 0.8rem; min-height: 2.86rem; white-space: pre-wrap; background: rgb(204, 204, 204); display: block; overflow-x: hidden; }
-p .md-image:only-child { display: inline-block; width: 100%; text-align: center; }
-#write .MathJax_Display { margin: 0.8em 0px 0px; }
-.mathjax-block { white-space: pre; overflow: hidden; width: 100%; }
-p + .mathjax-block { margin-top: -1.143rem; }
-.mathjax-block:not(:empty)::after { display: none; }
-[contenteditable="true"]:active, [contenteditable="true"]:focus { outline: none; box-shadow: none; }
-.task-list { list-style-type: none; }
-.task-list-item { position: relative; padding-left: 1em; }
-.task-list-item input { position: absolute; top: 0px; left: 0px; }
-.math { font-size: 1rem; }
-.md-toc { min-height: 3.58rem; position: relative; font-size: 0.9rem; border-radius: 10px; }
-.md-toc-content { position: relative; margin-left: 0px; }
-.md-toc::after, .md-toc-content::after { display: none; }
-.md-toc-item { display: block; color: rgb(65, 131, 196); text-decoration: none; }
-.md-toc-inner:hover { }
-.md-toc-inner { display: inline-block; cursor: pointer; }
-.md-toc-h1 .md-toc-inner { margin-left: 0px; font-weight: bold; }
-.md-toc-h2 .md-toc-inner { margin-left: 2em; }
-.md-toc-h3 .md-toc-inner { margin-left: 4em; }
-.md-toc-h4 .md-toc-inner { margin-left: 6em; }
-.md-toc-h5 .md-toc-inner { margin-left: 8em; }
-.md-toc-h6 .md-toc-inner { margin-left: 10em; }
-@media screen and (max-width: 48em) {
-  .md-toc-h3 .md-toc-inner { margin-left: 3.5em; }
-  .md-toc-h4 .md-toc-inner { margin-left: 5em; }
-  .md-toc-h5 .md-toc-inner { margin-left: 6.5em; }
-  .md-toc-h6 .md-toc-inner { margin-left: 8em; }
+header.top{
+  position:sticky; top:0; z-index:50;
+  background:rgba(246,244,239,.94); backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  padding:12px 20px 10px;
 }
-a.md-toc-inner { font-size: inherit; font-style: inherit; font-weight: inherit; line-height: inherit; }
-.footnote-line a:not(.reversefootnote) { color: inherit; }
-.md-attr { display: none; }
-.md-fn-count::after { content: "."; }
-.md-tag { opacity: 0.5; }
-.md-comment { color: rgb(162, 127, 3); opacity: 0.8; font-family: monospace; }
-code { text-align: left; }
-h1 .md-tag, h2 .md-tag, h3 .md-tag, h4 .md-tag, h5 .md-tag, h6 .md-tag { font-weight: initial; opacity: 0.35; }
-a.md-print-anchor { border-width: initial !important; border-style: none !important; border-color: initial !important; display: inline-block !important; position: absolute !important; width: 1px !important; right: 0px !important; outline: none !important; background: transparent !important; text-decoration: initial !important; text-shadow: initial !important; }
-.md-inline-math .MathJax_SVG .noError { display: none !important; }
-.mathjax-block .MathJax_SVG_Display { text-align: center; margin: 1em 0em; position: relative; text-indent: 0px; max-width: none; max-height: none; min-height: 0px; min-width: 100%; width: auto; display: block !important; }
-.MathJax_SVG_Display, .md-inline-math .MathJax_SVG_Display { width: auto; margin: inherit; display: inline-block !important; }
-.MathJax_SVG .MJX-monospace { font-family: monospace; }
-.MathJax_SVG .MJX-sans-serif { font-family: sans-serif; }
-.MathJax_SVG { display: inline; font-style: normal; font-weight: normal; line-height: normal; zoom: 90%; text-indent: 0px; text-align: left; text-transform: none; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; direction: ltr; max-width: none; max-height: none; min-width: 0px; min-height: 0px; border: 0px; padding: 0px; margin: 0px; }
-.MathJax_SVG * { transition: none; }
-.md-diagram-panel > svg { max-width: 100%; }
-[lang="flow"] svg, [lang="mermaid"] svg { max-width: 100%; }
-
-
-:root { --side-bar-bg-color: #fafafa; --control-text-color: #777; }
-@font-face { font-family: "Open Sans"; font-style: normal; font-weight: normal; src: local("Open Sans Regular"), url("./github/400.woff") format("woff"); }
-@font-face { font-family: "Open Sans"; font-style: italic; font-weight: normal; src: local("Open Sans Italic"), url("./github/400i.woff") format("woff"); }
-@font-face { font-family: "Open Sans"; font-style: normal; font-weight: bold; src: local("Open Sans Bold"), url("./github/700.woff") format("woff"); }
-@font-face { font-family: "Open Sans"; font-style: italic; font-weight: bold; src: local("Open Sans Bold Italic"), url("./github/700i.woff") format("woff"); }
-html { font-size: 16px; }
-body { font-family: "Open Sans", "Clear Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; color: rgb(51, 51, 51); line-height: 1.6; }
-#write { max-width: 860px; margin: 0px auto; padding: 20px 30px 100px; }
-#write > ul:first-child, #write > ol:first-child { margin-top: 30px; }
-body > :first-child { margin-top: 0px !important; }
-body > :last-child { margin-bottom: 0px !important; }
-a { color: rgb(65, 131, 196); }
-h1, h2, h3, h4, h5, h6 { position: relative; margin-top: 1rem; margin-bottom: 1rem; font-weight: bold; line-height: 1.4; cursor: text; }
-h1:hover a.anchor, h2:hover a.anchor, h3:hover a.anchor, h4:hover a.anchor, h5:hover a.anchor, h6:hover a.anchor { text-decoration: none; }
-h1 tt, h1 code { font-size: inherit; }
-h2 tt, h2 code { font-size: inherit; }
-h3 tt, h3 code { font-size: inherit; }
-h4 tt, h4 code { font-size: inherit; }
-h5 tt, h5 code { font-size: inherit; }
-h6 tt, h6 code { font-size: inherit; }
-h1 { padding-bottom: 0.3em; font-size: 2.25em; line-height: 1.2; border-bottom: 1px solid rgb(238, 238, 238); }
-h2 { padding-bottom: 0.3em; font-size: 1.75em; line-height: 1.225; border-bottom: 1px solid rgb(238, 238, 238); }
-h3 { font-size: 1.5em; line-height: 1.43; }
-h4 { font-size: 1.25em; }
-h5 { font-size: 1em; }
-h6 { font-size: 1em; color: rgb(119, 119, 119); }
-p, blockquote, ul, ol, dl, table { margin: 0.8em 0px; }
-li > ol, li > ul { margin: 0px; }
-hr { height: 4px; padding: 0px; margin: 16px 0px; background-color: rgb(231, 231, 231); border-width: 0px 0px 1px; border-style: none none solid; border-top-color: initial; border-right-color: initial; border-left-color: initial; border-image: initial; overflow: hidden; box-sizing: content-box; border-bottom-color: rgb(221, 221, 221); }
-body > h2:first-child { margin-top: 0px; padding-top: 0px; }
-body > h1:first-child { margin-top: 0px; padding-top: 0px; }
-body > h1:first-child + h2 { margin-top: 0px; padding-top: 0px; }
-body > h3:first-child, body > h4:first-child, body > h5:first-child, body > h6:first-child { margin-top: 0px; padding-top: 0px; }
-a:first-child h1, a:first-child h2, a:first-child h3, a:first-child h4, a:first-child h5, a:first-child h6 { margin-top: 0px; padding-top: 0px; }
-h1 p, h2 p, h3 p, h4 p, h5 p, h6 p { margin-top: 0px; }
-li p.first { display: inline-block; }
-ul, ol { padding-left: 30px; }
-ul:first-child, ol:first-child { margin-top: 0px; }
-ul:last-child, ol:last-child { margin-bottom: 0px; }
-blockquote { border-left: 4px solid rgb(221, 221, 221); padding: 0px 15px; color: rgb(119, 119, 119); }
-blockquote blockquote { padding-right: 0px; }
-table { padding: 0px; word-break: initial; }
-table tr { border-top: 1px solid rgb(204, 204, 204); margin: 0px; padding: 0px; }
-table tr:nth-child(2n) { background-color: rgb(248, 248, 248); }
-table tr th { font-weight: bold; border: 1px solid rgb(204, 204, 204); text-align: left; margin: 0px; padding: 6px 13px; }
-table tr td { border: 1px solid rgb(204, 204, 204); text-align: left; margin: 0px; padding: 6px 13px; }
-table tr th:first-child, table tr td:first-child { margin-top: 0px; }
-table tr th:last-child, table tr td:last-child { margin-bottom: 0px; }
-.CodeMirror-gutters { border-right: 1px solid rgb(221, 221, 221); }
-.md-fences, code, tt { border: 1px solid rgb(221, 221, 221); background-color: rgb(248, 248, 248); border-radius: 3px; font-family: Consolas, "Liberation Mono", Courier, monospace; padding: 2px 4px 0px; font-size: 0.9em; }
-.md-fences { margin-bottom: 15px; margin-top: 15px; padding: 8px 1em 6px; }
-.task-list { padding-left: 0px; }
-.task-list-item { padding-left: 32px; }
-.task-list-item input { top: 3px; left: 8px; }
-@media screen and (min-width: 914px) {
+.brandrow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brandrow h1{font-size:18px;margin:0;letter-spacing:.02em;font-weight:700}
+.brandrow .sub{font-size:12px;color:var(--ink3)}
+.toplink{
+  display:inline-flex;align-items:center;font-size:12px;font-weight:600;letter-spacing:.01em;
+  padding:3px 11px;border-radius:20px;background:#8a5a1e;color:#fffaf1;
+  text-decoration:none;white-space:nowrap;align-self:center;
+  box-shadow:0 1px 2px rgba(0,0,0,.12);transition:background .15s;
 }
-@media print {
-  html { font-size: 13px; }
-  table, pre { break-inside: avoid; }
-  pre { word-wrap: break-word; }
+.toplink:hover{background:#a86d24}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.seg{display:inline-flex;background:#ece8df;border-radius:8px;padding:2px;gap:2px}
+.seg button{
+  border:0;background:transparent;color:var(--ink2);font-size:12.5px;
+  padding:5px 11px;border-radius:6px;cursor:pointer;font-family:inherit;white-space:nowrap;
 }
-.md-fences { background-color: rgb(248, 248, 248); }
-#write pre.md-meta-block { padding: 1rem; font-size: 85%; line-height: 1.45; background-color: rgb(247, 247, 247); border: 0px; border-radius: 3px; color: rgb(119, 119, 119); margin-top: 0px !important; }
-.mathjax-block > .code-tooltip { bottom: 0.375rem; }
-#write > h3.md-focus::before { left: -1.5625rem; top: 0.375rem; }
-#write > h4.md-focus::before { left: -1.5625rem; top: 0.285714rem; }
-#write > h5.md-focus::before { left: -1.5625rem; top: 0.285714rem; }
-#write > h6.md-focus::before { left: -1.5625rem; top: 0.285714rem; }
-.md-image > .md-meta { border: 1px solid rgb(221, 221, 221); border-radius: 3px; font-family: Consolas, "Liberation Mono", Courier, monospace; padding: 2px 4px 0px; font-size: 0.9em; color: inherit; }
-.md-tag { color: inherit; }
-.md-toc { margin-top: 20px; padding-bottom: 20px; }
-.sidebar-tabs { border-bottom: none; }
-#typora-quick-open { border: 1px solid rgb(221, 221, 221); background-color: rgb(248, 248, 248); }
-#typora-quick-open-item { background-color: rgb(250, 250, 250); border-color: rgb(254, 254, 254) rgb(229, 229, 229) rgb(229, 229, 229) rgb(238, 238, 238); border-style: solid; border-width: 1px; }
-#md-notification::before { top: 10px; }
-.on-focus-mode blockquote { border-left-color: rgba(85, 85, 85, 0.12); }
-header, .context-menu, .megamenu-content, footer { font-family: "Segoe UI", Arial, sans-serif; }
-.file-node-content:hover .file-node-icon, .file-node-content:hover .file-node-open-state { visibility: visible; }
-.mac-seamless-mode #typora-sidebar { background-color: var(--side-bar-bg-color); }
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:#fffdf9;color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+#q{
+  flex:1;min-width:170px;max-width:300px;border:1px solid var(--line);background:#fffdf9;
+  border-radius:8px;padding:6px 11px;font-size:13px;font-family:inherit;color:var(--ink);outline:none;
+}
+#q:focus{border-color:#c9bfa9}
+.count{margin-left:auto;font-size:12px;color:var(--ink3);white-space:nowrap}
 
+main{display:flex;gap:0;align-items:flex-start;max-width:1400px;margin:0 auto}
+aside#side{
+  width:246px;flex:0 0 246px;position:sticky;top:96px;
+  max-height:calc(100vh - 110px);overflow:auto;
+  padding:18px 8px 30px 20px;border-right:1px solid var(--line);
+}
+aside h3{font-size:11.5px;color:var(--ink3);letter-spacing:.08em;margin:14px 0 6px;font-weight:600}
+aside h3:first-child{margin-top:0}
+aside a{
+  display:block;font-size:12.5px;color:var(--ink2);text-decoration:none;
+  padding:3px 8px;border-radius:5px;cursor:pointer;
+}
+aside a:hover{background:#ece8df;color:var(--ink)}
+aside a.lv2{padding-left:8px}
+aside a.lv3{padding-left:20px;font-size:12px;color:var(--ink3)}
+aside a.act{background:#fffdf9;color:var(--ink);font-weight:600;box-shadow:inset 2px 0 0 #22201c}
 
+#content{flex:1;min-width:0;padding:18px 24px 60px}
 
+.book{margin-bottom:8px}
+.bookhead{
+  display:flex;align-items:center;gap:10px;margin:26px 0 12px;padding-bottom:8px;
+  border-bottom:2px solid #22201c;
+}
+.bookhead h2{font-size:16px;margin:0;font-weight:700;letter-spacing:.02em}
+.bookhead .tag{font-size:11px;color:var(--ink3)}
+.book:first-child .bookhead{margin-top:4px}
 
+.chap{margin:0 0 6px}
+.chaphead{
+  display:flex;align-items:center;gap:8px;margin:18px 0 10px;cursor:pointer;user-select:none;
+}
+.chaphead .num{
+  font-size:11px;font-weight:700;color:#fffdf9;background:#22201c;
+  width:20px;height:20px;border-radius:5px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+}
+.chaphead h3{font-size:14.5px;margin:0;font-weight:700}
+.chaphead .cnt{font-size:11px;color:var(--ink3)}
+.chaphead .arrow{margin-left:auto;font-size:11px;color:var(--ink3);transition:transform .18s}
+.chap.collapsed .arrow{transform:rotate(-90deg)}
+.chap.collapsed .chapbody{display:none}
 
+.secblock{margin:0 0 14px;padding:0 0 0 28px;border-left:1px dashed #ded8cc}
+.sechead{display:flex;align-items:baseline;gap:8px;margin:0 0 7px;flex-wrap:wrap}
+.sechead .code{font-size:12px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums}
+.sechead .name{font-size:13.5px;font-weight:600}
+.sechead .meta{font-size:11px;color:var(--ink3)}
 
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:9px}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:9px;
+  padding:10px 12px 11px;position:relative;overflow:hidden;
+  box-shadow:0 1px 2px rgba(0,0,0,.03);
+}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)}
+.chead{display:flex;align-items:center;gap:6px;margin-bottom:5px;flex-wrap:wrap}
+.teacher{font-size:11.5px;font-weight:700;color:var(--c)}
+.badge{
+  font-size:10.5px;padding:1px 6px;border-radius:4px;font-weight:600;
+  background:#efeee9;color:#57534a;
+}
+.badge.t概念{background:#e8f0fd;color:#1d4ed8}
+.badge.t模型{background:#e5f5ee;color:#047857}
+.badge.t习题{background:#fdf0dd;color:#b45309}
+.badge.t实验{background:#e2f2f9;color:#0369a1}
+.badge.t衔接{background:#fce9f1;color:#be185d}
+.badge.t特批{background:#fdeaea;color:#b91c1c}
+.stars{margin-left:auto;font-size:10.5px;color:#c2a34a;letter-spacing:1px}
+.card h4{font-size:13px;margin:0 0 5px;font-weight:600;line-height:1.42;word-break:break-word}
+.meta{display:flex;gap:9px;flex-wrap:wrap;font-size:11px;color:var(--ink3);margin-bottom:6px}
+.meta .bv{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:10.5px}
+.note{font-size:11.5px;color:var(--ink2);margin:0 0 8px;line-height:1.5}
+.acts{display:flex;gap:7px;flex-wrap:wrap}
+.btn{
+  font-size:11.5px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);
+  background:#f4f1ea;color:var(--ink2);text-decoration:none;cursor:pointer;font-family:inherit;
+}
+.btn:hover{background:#ebe6dc;color:var(--ink)}
+.btn.primary{background:#22201c;border-color:#22201c;color:#fbf9f4;font-weight:600}
+.btn.primary:hover{background:#3a3630}
+
+.gap{
+  background:#fbf3e4;border:1px dashed #d8c49a;border-radius:8px;
+  padding:8px 12px;font-size:11.5px;color:#8a6d2f;margin:0 0 14px 28px;
+}
+.gap b{font-weight:700}
+
+.empty{padding:60px 20px;text-align:center;color:var(--ink3);font-size:13px}
+
+footer{
+  border-top:1px solid var(--line);margin-top:20px;padding:20px 24px 40px;
+  max-width:1400px;margin-left:auto;margin-right:auto;
+  font-size:11.5px;color:var(--ink3);line-height:1.8;
+}
+footer b{color:var(--ink2)}
+footer .rules{margin-top:8px}
+footer .rules span{display:inline-block;margin-right:14px}
+
+/* ============ 补充条目 ============ */
+.xblock{
+  margin:10px 0 14px;background:#fdfcf8;border:1px solid var(--line);
+  border-left:3px solid #b08d57;border-radius:9px;padding:10px 12px 12px;
+}
+.xhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.xhead h4{margin:0;font-size:12.5px;font-weight:700;color:#7a5a2e;letter-spacing:.02em}
+.xhead span{font-size:11px;color:var(--ink3);line-height:1.5}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:7px}
+.xcard{
+  display:block;text-decoration:none;color:inherit;background:#fff;
+  border:1px solid var(--line);border-left:3px solid var(--c);border-radius:7px;
+  padding:6px 9px 7px;transition:background .15s,border-color .15s;
+}
+.xcard:hover{background:#faf6ec;border-color:#d9d1c2}
+.xcard .xt{font-size:11px;font-weight:700;color:var(--c);margin-right:5px}
+.xcard .xtag{font-size:10px;color:#8a6d2f;background:#fbf3e4;border-radius:4px;padding:0 5px}
+.xcard b{display:block;font-size:12.5px;font-weight:600;line-height:1.45;margin:3px 0 2px;word-break:break-word}
+.xcard .xm{font-size:10.5px;color:var(--ink3)}
+
+/* ============ 主导航与讲题区 ============ */
+#mainNav{margin-left:auto}
+main.hidden{display:none}
+#teach{display:none;max-width:1400px;margin:0 auto;padding:22px 24px 60px}
+#teach.on{display:block}
+.teachhead{border-bottom:2px solid var(--ink);padding-bottom:10px}
+.teachhead h2{font-size:18px;margin:0 0 7px;font-weight:700}
+.teachhead p{font-size:12.5px;color:var(--ink2);margin:0;line-height:1.75}
+.teachgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:9px;margin-top:14px}
+.emptybox{
+  border:1px dashed #d8c49a;background:#fbf7ec;border-radius:10px;
+  padding:24px 20px;color:#8a6d2f;font-size:13px;line-height:2;margin-top:14px;
+}
+.emptybox .tmpl{
+  display:inline-block;margin:6px 0;padding:8px 12px;border-radius:8px;
+  background:#fffdf9;border:1px solid #e6e1d8;color:var(--ink2);font-size:12px;line-height:1.8;
+}
+.mk{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.mk span{font-size:11.5px;color:var(--ink3);background:#ece8df;border-radius:20px;padding:3px 11px}
+
+@media(max-width:860px){
+  aside#side{display:none}
+  #content{padding:14px 14px 50px}
+  .secblock{padding-left:14px}
+  .gap{margin-left:14px}
+  #q{max-width:none;flex-basis:100%}
+}
 </style>
 </head>
-<body class='typora-export' >
-<div  id='write'  class = 'is-node'><h1><a name='header-n3' class='md-header-anchor '></a>冠乔好物理</h1><h2><a name='header-n5' class='md-header-anchor '></a>一、基本概念公式</h2><p><a href='https://s2.loli.net/2025/01/11/yhjsOJqWlewp3Rb.png'>公式上</a>   <a href='https://s2.loli.net/2025/01/11/Y3b7JKLiWADjgPd.png'>公式下</a></p><p></p><h3><a name='header-n10' class='md-header-anchor '></a>读教材系列</h3><p><a href='https://www.bilibili.com/video/BV1AU4y1c7r4?spm_id_from=333.788.videopod.sections'>夏总带你读教材-01-目录&amp;序言</a>  <a href='https://www.bilibili.com/video/BV1ML4y1z7Jh?spm_id_from=333.788.videopod.sections'>02-运动的描述（上）</a>  <a href='https://www.bilibili.com/video/BV1Vb4y187Hw?spm_id_from=333.788.videopod.sections'>03-运动的描述（中)</a> <a href='https://www.bilibili.com/video/BV1Eh411b7wa?spm_id_from=333.788.videopod.sections'>04-运动的描述（下）</a> <a href='https://www.bilibili.com/video/BV1G3411b7Aq?spm_id_from=333.788.videopod.sections'>05-匀变速直线运动（上）</a> <a href='https://www.bilibili.com/video/BV1PL41177Jp?spm_id_from=333.788.videopod.sections'>06-匀变速直线运动（下）</a> <a href='https://www.bilibili.com/video/BV19b4y1Y75g?spm_id_from=333.788.videopod.sections'>07-相互作用力/弹力与重力</a> <a href='https://www.bilibili.com/video/BV1Uf4y1Z76a?spm_id_from=333.788.videopod.sections'>08-相互作用力/牛顿第三定律</a> <a href='https://www.bilibili.com/video/BV1Gt4y147CJ?spm_id_from=333.788.videopod.sections'>09-力的合成与分解&amp;共点力平衡</a> <a href='https://www.bilibili.com/video/BV1vZ4y1Y7zf?spm_id_from=333.788.videopod.sections'>10-运动和力的关系&amp;牛顿第一定律</a> <a href='https://www.bilibili.com/video/BV1h94y1Q778?spm_id_from=333.788.videopod.sections'>11-牛顿第二定律&amp;力学单位制</a> <a href='https://www.bilibili.com/video/BV1BG411n7wD?spm_id_from=333.788.videopod.sections'>12-超失重&amp;牛顿第二定律的应用</a> <a href='https://www.bilibili.com/video/BV1fe4y1Q7xW?spm_id_from=333.788.videopod.sections'>13-曲线运动&amp;运动的合成与分解</a> <a href='https://www.bilibili.com/video/BV1Xe4y1D7Y4?spm_id_from=333.788.videopod.sections'>14-平抛运动</a> <a href='https://www.bilibili.com/video/BV1he411g7Jk?spm_id_from=333.788.videopod.sections'>15- 圆周运动基础&amp;矢量叉乘</a></p><p></p><h3><a name='header-n13' class='md-header-anchor '></a>章节知识模型</h3><p><a href='bigthing.html'>分章节知识模型</a></p><p></p><h2><a name='header-n18' class='md-header-anchor '></a>二、二级结论</h2><p><a href='%E5%86%A0%E4%B9%94%E5%A5%BD%E7%89%A9%E7%90%86/%E5%A4%8F%E8%80%81%E5%B8%88%E7%89%A9%E7%90%86%E4%BA%8C%E7%BA%A7%E7%BB%93%E8%AE%BA%E5%90%88%E9%9B%86.pdf'>夏梦迪老师二级结论</a></p><p><a href='2conpt.html'>二级结论图文</a></p><p><a href='https://www.bilibili.com/video/BV1pu411a7eN/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>变换参考系实例</a></p><p><a href='https://s2.loli.net/2025/01/12/zguLEkK9O1GVdQb.jpg'>劈柴</a></p><p><a href='https://wl.nobook.com/balancePhysicsPlayer?resourceId=1141&title=%E5%8A%A8%E6%80%81%E5%B9%B3%E8%A1%A1%EF%BC%9A%E6%99%BE%E8%A1%A3%E7%BB%B3%E6%A8%A1%E5%9E%8B%EF%BC%881%EF%BC%89&returnUrl=%252Fconsole%252Ftemplates%252Fresource'>晾衣绳模型</a></p><p></p><h2><a name='header-n29' class='md-header-anchor '></a>三、三板斧</h2><p> <a href='https://www.bilibili.com/video/BV1zf421e7YV/?spm_id_from=333.1387.homepage.video_card.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>超声测速黄夫人</a> <a href='https://www.bilibili.com/video/BV1Yt411x7Hk/?spm_id_from=333.1387.collection.video_card.click'>传送带黄夫人 </a> <a href='https://www.bilibili.com/video/BV1rRrcYJE7b/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>动量全解夏梦迪 </a> <a href='https://www.bilibili.com/video/BV1paBLYDEPG/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>最新热学夏梦迪 </a> <a href='https://www.netpad.net.cn/svg.html#posts/1268073'>小船过河</a>  <a href='https://www.netpad.net.cn/svg.html#posts/1267721'>光学折射全反射</a> <a href='https://www.bilibili.com/video/BV1jok2YzEf8/?spm_id_from=333.1387.search.video_card.click'> 配速法蔡明哲 </a> <a href='https://www.bilibili.com/video/BV1YSq8YrEmv/?vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>正则动量夏梦迪 </a>  <a href='https://www.bilibili.com/video/BV17sk8Y4EnK/?spm_id_from=333.1387.homepage.video_card.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>晴姐机械波</a>磁流体发电机 电磁流量计  <a href='https://www.bilibili.com/video/BV1vrSBYAEnE/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>霍尔效应</a> </p><p><a href='https://www.bilibili.com/video/BV1Wf421q7kG/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>晴姐蒙题法</a></p><h2><a name='header-n34' class='md-header-anchor '></a>四、实验</h2><h3><a name='header-n35' class='md-header-anchor '></a>模拟</h3><p> <a href='https://wl.nobook.com/console/templates/resource'>NB物理</a>  <a href='https://wl.nobook.com/physicsGame?resourceId=1201&title=%E5%B0%8F%E8%88%B9%E8%BF%87%E6%B2%B3&returnUrl=%252Fconsole%252Ftemplates%252Ftopic%253Fid%253D3156'>小船过河</a>  <a href='https://wl.nobook.com/physics/44c1dc54999fdf792972d8a5a4b334b3?moduleId=5&is_resource_show=1&title=%E5%90%91%E5%BF%83%E5%8A%9B%E6%BC%94%E7%A4%BA%E4%BB%AA&returnUrl=%252Fconsole%252Ftemplates%252Fresource'>向心力演示仪</a>  <a href='https://wl.nobook.com/physics/a40b09d7454c1081adacf0da5b91c912?moduleId=1&is_resource_show=1&title=%E4%BC%8F%E5%AE%89%E6%B3%95%E6%B5%8B%E7%94%B5%E9%98%BB%E5%88%86%E5%8E%8B%E6%8E%A5%E6%B3%95&returnUrl=%252Fconsole%252Ftemplates%252Fresource'>分压接法测灯泡电阻</a> <a href='https://wl.nobook.com/physics/d754af1f1409d585859dedd892231356?moduleId=5&is_resource_show=1&title=%E6%B3%A2%E7%9A%84%E5%B9%B2%E6%B6%89&returnUrl=%252Fconsole%252Ftemplates%252Fresource'>波的干涉和衍射</a>  <a href='https://wl.nobook.com/physics/4083af03e3bac67e9a7401a383670723?moduleId=1&is_resource_show=1&title=%E6%B5%8B%E9%87%8F%E7%94%B5%E6%BA%90%E7%94%B5%E5%8A%A8%E5%8A%BF%E5%92%8C%E5%86%85%E9%98%BB&returnUrl=%252Fconsole%252Ftemplates%252Fresource'>测电源电动势和内阻</a></p><h3><a name='header-n38' class='md-header-anchor '></a>讲解</h3><p><a href='https://www.douyin.com/user/MS4wLjABAAAA6Ng3pOjPdYbNUmxukgdQwCmxZrZWl1CHXJ2DI3r4DSuJYF6ANsILPP3Tiw8fQdWH?from_tab_name=main&vid=7451144209123347722'>萝卜高中物理实验</a>   <a href='https://www.douyin.com/user/MS4wLjABAAAA6Ng3pOjPdYbNUmxukgdQwCmxZrZWl1CHXJ2DI3r4DSuJYF6ANsILPP3Tiw8fQdWH?from_tab_name=main&modal_id=7451144209123347722'>湖北测电阻2021</a></p><h2><a name='header-n41' class='md-header-anchor '></a>五、考试技巧及其他</h2><p><a href='https://www.douyin.com/user/MS4wLjABAAAA4Ml20Lir4dUxUTXtUGwEqZGa8Qt_264H9aijhXv1yG-RXTgutn8Ojg0BgIN0I4MA?from_tab_name=main'>襄阳四中物理郑老师</a></p><p><a href='https://www.bilibili.com/video/BV1pz4y1s7tP/?spm_id_from=333.337.search-card.all.click&vd_source=ba08c9bf3bf5bc11a1b866f76df95003'>英语高考答题</a></p></div>
+<body>
+
+<header class="top">
+  <div class="brandrow">
+    <h1>方老师有方法</h1>
+    <span class="sub">高中物理 · 六册名师视频索引 与 方老师讲题</span>
+    <a class="toplink" href="https://gaokao-ten-years.app.workbuddy.host/?sharecode=TOX2B7BBSW" target="_blank" rel="noopener">十一年高考真题汇编 ↗</a>
+    <div class="seg" id="mainNav">
+      <button data-s="index" class="on">视频索引</button>
+      <button data-s="teach">方老师讲物理题</button>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="seg" id="viewSeg">
+      <button data-v="sync" class="on">同步视图</button>
+      <button data-v="topic">知识点视图</button>
+    </div>
+    <div class="seg" id="typeSeg">
+      <button data-t="all" class="on">全部课型</button>
+      <button data-t="概念">概念课</button>
+      <button data-t="模型">模型课</button>
+      <button data-t="习题">习题课</button>
+      <button data-t="实验">实验课</button>
+      <button data-t="衔接">衔接课</button>
+    </div>
+    <input id="q" placeholder="搜索老师 / 知识点 / 标题">
+    <span class="count" id="count"></span>
+  </div>
+</header>
+
+<section id="teach">
+  <div class="teachhead">
+    <h2>方老师讲物理题</h2>
+    <p>这一栏留给自己的讲题：一道题一张卡片，按「方法 / 压轴 / 错题」三类归档，点开即在 B 站播放。目前是空的，结构已经搭好，后续往里加内容即可。</p>
+  </div>
+  <div class="seg" id="teachSeg" style="margin-top:12px">
+    <button data-k="all" class="on">全部</button>
+    <button data-k="方法">方法</button>
+    <button data-k="压轴">压轴</button>
+    <button data-k="错题">错题</button>
+  </div>
+  <div id="teachBody"></div>
+</section>
+
+<main>
+  <aside id="side"></aside>
+  <section id="content"></section>
+</main>
+
+<footer>
+  <b>方老师有方法</b>　高中物理 · 视频索引 + 讲题空间　｜　<b>索引数据采集：2026-12-18</b>，全部条目来自 B 站官方账号投稿，BV 号与标题经接口核验；播放量取自同日数据，仅作热度参考。
+  <div class="rules">
+    <span><b>分工规则</b>　概念课＝黄夫人｜模型课＝莫荒年｜习题课＝跳跳学长｜专题特批＝夏梦迪｜衔接课＝晴姐</span>
+  </div>
+  <div class="rules">
+    <span><b>一个内容一位老师</b>　同一条目只挂一位老师；同一课时出现多位老师时，必然分属不同课型。</span>
+    <span><b>补充条目</b>　标为「补充」的加餐视频来自教师个人清单，挂在其对应课时下方，不计入课时统计。</span>
+  </div>
+  <div class="rules">
+    <span><b>缺口</b>　已覆盖初高衔接、必修一至必修三、选择性必修一至三共六册，各册缺口见目录内标注；高考二轮专题尚未纳入。</span>
+  </div>
+</footer>
+
+<script>
+/* ============ 数据 ============ */
+/* type: 概念/模型/习题/实验/衔接/特批 ; star: 1基础 2中档 3拔高 */
+const DATA=[
+/* ---------- 初高衔接 ---------- */
+{bk:'初高衔接',ch:0,chName:'入学衔接',sec:'0.1',secName:'运动学速通',type:'衔接',t:'晴姐',bv:'BV1zB3Xz4EX8',title:'【初高衔接】零基础拿捏高一物理：20分钟吃透运动学',min:20,play:3274657,star:1,topics:['运动学描述'],note:'衔接段最快建立运动学语感，20 分钟一镜到底，适合开学前预习用。'},
+{bk:'初高衔接',ch:0,chName:'入学衔接',sec:'0.2',secName:'板块化衔接',type:'衔接',t:'晴姐',bv:'BV1L5KUzfEya',title:'【初高衔接】初升高物理断层？六大板块带你无缝衔接',min:0,play:752991,star:1,topics:['运动学描述'],note:'把初高中断层拆成六大板块，可作为开学第一课的学情诊断清单。'},
+{bk:'初高衔接',ch:0,chName:'入学衔接',sec:'0.3',secName:'刹车陷阱',type:'衔接',t:'晴姐',bv:'BV1B3htzqE2b',title:'【初高衔接】从0学透刹车陷阱！匀变速直线运动陷阱拆解',min:0,play:270762,star:2,topics:['匀变速直线运动'],note:'刹车问题是最典型的「先判断再计算」陷阱，单独一集讲透，适合做易错点专题。'},
+
+/* ---------- 必修第一册 第1章 ---------- */
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.1',secName:'质点 参考系',type:'概念',t:'黄夫人',bv:'BV1Y64y1B7QC',title:'1.【运动的描述】质点',min:14.9,play:15577513,star:1,topics:['运动学描述'],note:'全系列播放量最高的一条，理想模型讲得最轻，适合作为高一物理第一节课。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.1',secName:'质点 参考系',type:'概念',t:'黄夫人',bv:'BV1LA411P7nS',title:'2.【运动的描述】参考系',min:14.4,play:4500265,star:1,topics:['运动学描述'],note:'与质点衔接紧密，同一位老师连着看不会断。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.2',secName:'时间 位移',type:'概念',t:'黄夫人',bv:'BV1by4y157gG',title:'3.【运动的描述】时间时刻',min:15.6,play:4380598,star:1,topics:['运动学描述'],note:'时间与时刻的区分，学生第一周最容易含糊的地方。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.2',secName:'时间 位移',type:'概念',t:'黄夫人',bv:'BV1B64y1B7wu',title:'4.【运动的描述】位移路程',min:17.4,play:4054768,star:1,topics:['运动学描述'],note:'矢量与标量的第一次正面交锋，配矢量标量那集一起用。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.3',secName:'位置变化快慢——速度',type:'概念',t:'黄夫人',bv:'BV12q4y1n7Lx',title:'6.【运动的描述】速度速率',min:19.9,play:4845184,star:1,topics:['运动学描述'],note:'平均速度与瞬时速度的分界讲得清楚，是后续加速度的前置。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.3',secName:'位置变化快慢——速度',type:'习题',t:'跳跳学长',bv:'BV1X5411o7n6',title:'【必修1基础课】6.速度四兄弟',min:31.8,play:766282,star:2,topics:['运动学描述'],note:'把平均速度、瞬时速度、平均速率、瞬时速率四者一次对比，做题层面最好用。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.4',secName:'速度变化快慢——加速度',type:'概念',t:'黄夫人',bv:'BV13o4y1D7m1',title:'9.【运动的描述】加速度导学',min:20.6,play:4671974,star:2,topics:['运动学描述'],note:'加速度是高一第一道坎，这条用生活情境引入，适合新课。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.4',secName:'速度变化快慢——加速度',type:'模型',t:'莫荒年',bv:'BV1JWEvzbEFr',title:'加速度—高一上—必修一',min:14.5,play:4945,star:2,topics:['运动学描述'],note:'按「读题—建情景—拆模型」走一遍加速度判断，正好补黄夫人缺的题型环节。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.4',secName:'运动图像',type:'概念',t:'黄夫人',bv:'BV1dL4y1Y7E1',title:'13.【运动的描述】x-t图像',min:28.9,play:4675180,star:2,topics:['运动学描述'],note:'图像题单列一集，斜率与截距的物理意义讲得最细。'},
+{bk:'必修第一册',ch:1,chName:'运动的描述',sec:'1.4',secName:'运动图像',type:'概念',t:'黄夫人',bv:'BV1w64y1q7Mp',title:'14.【运动的描述】v-t图像',min:20.8,play:3485959,star:2,topics:['运动学描述'],note:'与 x-t 图配套，面积表示位移这个点是考试高频。'},
+
+/* ---------- 必修第一册 第2章 ---------- */
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.1',secName:'实验：小车速度随时间变化的规律',type:'实验',t:'黄夫人',bv:'BV17y4y1V7N1',title:'27.【匀变速直线运动】打点计时器-纸带分析',min:15.2,play:3579661,star:2,topics:['实验方法'],note:'纸带处理是力学实验的地基，逐差法在这条里讲得最实用。'},
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.2',secName:'速度与时间的关系',type:'概念',t:'黄夫人',bv:'BV11P4y1W7LP',title:'16.【匀变速直线运动】公式推导',min:19.2,play:5380848,star:2,topics:['匀变速直线运动'],note:'全场播放最高的一条公式课，推导过程完整，适合作为公式来源的正式讲解。'},
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.3',secName:'位移与时间的关系',type:'概念',t:'跳跳学长',bv:'BV15e411T74w',title:'【必修1基础课】15.匀变速直线运动基本公式',min:39.5,play:980498,star:2,topics:['匀变速直线运动'],note:'黄夫人缺少位移公式的独立条目，这一节由跳跳学长补位，公式体系最完整。'},
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.3',secName:'位移与时间的关系',type:'习题',t:'黄夫人',bv:'BV1Pg411j7pu',title:'17.【匀变速直线运动】解题思路',min:10.1,play:4333747,star:2,topics:['匀变速直线运动'],note:'短小但抓要点：先选公式再代数据，可作为课堂例题的组织框架。'},
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.4',secName:'自由落体运动',type:'概念',t:'黄夫人',bv:'BV1y64y1i7ei',title:'24.【匀变速直线运动】自由落体',min:20.8,play:4178584,star:1,topics:['匀变速直线运动'],note:'把自由落体当成匀变速的特例来讲，避免学生另起一套公式。'},
+{bk:'必修第一册',ch:2,chName:'匀变速直线运动的研究',sec:'2.4',secName:'自由落体运动',type:'模型',t:'跳跳学长',bv:'BV1SB4y1j7ij',title:'【必修1基础课】24.自由落体比例问题',min:16.9,play:333783,star:3,topics:['匀变速直线运动'],note:'换人说明：原挂莫荒年「比例法」一条，实为匀变速比例通法而非自由落体专讲，已改用跳跳学长的自由落体比例模型。'},
+
+/* ---------- 必修第一册 第3章 ---------- */
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.1',secName:'重力与弹力',type:'概念',t:'黄夫人',bv:'BV1Tt411f7Eg',title:'1.【必修一】【力学】重力',min:7.5,play:5091662,star:1,topics:['相互作用与平衡'],note:'七分钟讲完重力，适合课前十分钟的短平快引入。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.1',secName:'重力与弹力',type:'概念',t:'黄夫人',bv:'BV1Tt411f7Md',title:'2.【必修一】【力学】弹力',min:38.5,play:5881052,star:2,topics:['相互作用与平衡'],note:'弹力方向判断是受力分析第一步，这条讲得最系统。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.1',secName:'重力与弹力',type:'模型',t:'莫荒年',bv:'BV1NT2gBHErf',title:'《胡克定律》学扎实，物理成绩稳稳涨',min:5.8,play:8038,star:2,topics:['相互作用与平衡'],note:'胡克定律的题型化处理，五分钟可插入课堂作为当堂练习讲解。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.2',secName:'摩擦力',type:'概念',t:'黄夫人',bv:'BV1Ft411f7jm',title:'3.【必修一】【力学】摩擦力方向判断',min:31.7,play:6010935,star:2,topics:['相互作用与平衡'],note:'摩擦力方向判断的经典讲法，学生最常错的就是「相对」二字。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.2',secName:'摩擦力',type:'概念',t:'黄夫人',bv:'BV1wt411f78k',title:'4.【必修一】【力学】摩擦力大小计算',min:17.5,play:4273756,star:2,topics:['相互作用与平衡'],note:'方向讲完紧接着讲大小，两集连用即成一节完整课。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.2',secName:'摩擦力',type:'特批',t:'夏梦迪',bv:'BV1dBp3zvE9R',title:'一轮复习破局之战！30分钟突破摩擦力考点',min:27.4,play:212212,star:3,topics:['相互作用与平衡'],note:'特批换人：从考点视角倒推摩擦力，适合你在备课时做命题角度参考。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.3',secName:'牛顿第三定律',type:'概念',t:'跳跳学长',bv:'BV1RG4y1b7uS',title:'【必修1系统课】42.牛顿第三定律',min:19.2,play:504906,star:1,topics:['相互作用与平衡'],note:'特批换人：黄夫人官方合集内无对应独立条目，由跳跳学长补位。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.4',secName:'力的合成和分解',type:'概念',t:'黄夫人',bv:'BV16b411c7op',title:'12.【必修一】【力学】力的合成取值范围',min:11.6,play:2419289,star:2,topics:['相互作用与平衡'],note:'合力范围问题是选择题常客，独立成集便于切割课时。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.4',secName:'力的合成和分解',type:'概念',t:'黄夫人',bv:'BV1rb411c7FZ',title:'13.【必修一】【力学】力的分解情况',min:15.7,play:3244178,star:2,topics:['相互作用与平衡'],note:'按效果分解的几种典型情形一次讲完，是正交分解的前置。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.4',secName:'力的合成和分解',type:'模型',t:'跳跳学长',bv:'BV16K411Z7Cz',title:'【必修1系统课】49.正交分解｜力学分析的最后一块拼图',min:34.6,play:410443,star:3,topics:['相互作用与平衡'],note:'换人说明：莫荒年官方投稿中无力的合成分解专题，此前所挂条目标题含混、实为动量内容，已改用跳跳学长的正交分解作方法课。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.5',secName:'共点力的平衡',type:'概念',t:'黄夫人',bv:'BV1yt41197oE',title:'15.【动态平衡】动态三角形',min:17.1,play:3627796,star:3,topics:['相互作用与平衡'],note:'动态平衡单独成系列，动态三角形是三种解法中最通用的一种。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.5',secName:'共点力的平衡',type:'模型',t:'莫荒年',bv:'BV1i1hJzGEAZ',title:'平均10秒！解决共点力平衡',min:17.6,play:113013,star:2,topics:['相互作用与平衡'],note:'他这一课里播放最高的一条，正好对应你要的中档题主力。'},
+{bk:'必修第一册',ch:3,chName:'相互作用——力',sec:'3.5',secName:'共点力的平衡',type:'特批',t:'夏梦迪',bv:'BV1Qw411s7GH',title:'不要正交分解！一分钟解决高中动态平衡问题',min:5.1,play:417053,star:3,topics:['相互作用与平衡'],note:'特批换人：反套路视角，五分钟讲完，适合在课上做方法对比。'},
+
+/* ---------- 必修第一册 第4章 ---------- */
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.1',secName:'牛顿第一定律',type:'概念',t:'跳跳学长',bv:'BV1tR4y1y7yb',title:'【必修1系统课】58.牛顿第一定律、力学单位制',min:45.4,play:460478,star:1,topics:['牛顿定律与动力学'],note:'特批换人：黄夫人合集内无牛一独立条目，这节课由跳跳学长承担。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.3',secName:'牛顿第二定律',type:'概念',t:'黄夫人',bv:'BV1dt411e7AD',title:'21.【必修一】【牛二】认识牛顿第二定律',min:18.2,play:4988811,star:2,topics:['牛顿定律与动力学'],note:'牛二的概念建构，从力与加速度的因果讲起，是全书中枢。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.3',secName:'牛顿第二定律',type:'模型',t:'莫荒年',bv:'BV1BHtmzDEo9',title:'高中物理70%的题目都会用到它！牛二定律保姆级讲解',min:18,play:41785,star:2,topics:['牛顿定律与动力学'],note:'牛二的题型拆解层，与黄夫人的概念课形成互补而非重复。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'习题',t:'跳跳学长',bv:'BV1J24y1X734',title:'【必修1系统课】72.板块问题-基础篇',min:54.8,play:908291,star:3,topics:['牛顿定律与动力学'],note:'板块模型是他这一册播放最高的题型课，共速型板块的标准流程。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'概念',t:'黄夫人',bv:'BV1Yt411x7Hk',title:'44.【必修一】【传送带】受力分析',min:32.8,play:3516072,star:3,topics:['牛顿定律与动力学'],note:'传送带模型的第一课：先判相对运动方向，再定摩擦力有无与方向，水平、倾斜两类一次讲完，是后面题型课的前置。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'习题',t:'跳跳学长',bv:'BV1DK411q716',title:'【必修1系统课】74.传送带问题-基础篇',min:42.2,play:722173,star:3,topics:['牛顿定律与动力学'],note:'水平同向传送带，摩擦力方向判断的集中训练。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'模型',t:'莫荒年',bv:'BV1U5JwzJEYv',title:'水平传送带模型',min:34.5,play:9618,star:2,topics:['牛顿定律与动力学'],note:'模型速通系列里最规整的一条，先拆模型再套方程。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'模型',t:'莫荒年',bv:'BV18tjqz2Ey5',title:'板块模型—v型启动',min:25.9,play:7821,star:3,topics:['牛顿定律与动力学'],note:'板块的进阶变式，适合作为压轴题的铺垫。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.5',secName:'牛顿运动定律的应用',type:'特批',t:'夏梦迪',bv:'BV1oS2ZYmEAc',title:'只需要20分钟接受我毕生所学板块问题的思维',min:19.9,play:207443,star:3,topics:['牛顿定律与动力学'],note:'特批换人：板块问题的思维框架，与你讲评课的高阶需求对齐。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.6',secName:'超重和失重',type:'概念',t:'黄夫人',bv:'BV1Yt411k7A5',title:'28.【必修一】【牛二】超重失重',min:17.4,play:2452769,star:1,topics:['牛顿定律与动力学'],note:'用加速度方向统一判断超失重，避开死记硬背。'},
+{bk:'必修第一册',ch:4,chName:'运动和力的关系',sec:'4.6',secName:'超重和失重',type:'模型',t:'莫荒年',bv:'BV1oabWzSE9B',title:'上超下失等为0，一个口诀搞定超重与失重',min:15.2,play:44115,star:1,topics:['牛顿定律与动力学'],note:'口诀化处理，适合作为当堂记忆点。'},
+
+/* ---------- 必修第二册 第5章 ---------- */
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.1',secName:'曲线运动',type:'概念',t:'黄夫人',bv:'BV1At411x7dq',title:'57.【必修二】【曲线运动】基础概念',min:16.8,play:6020181,star:1,topics:['曲线运动与抛体'],note:'速度方向沿切线这一点讲得最直观，必修二开篇必用。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.2',secName:'运动的合成与分解',type:'概念',t:'黄夫人',bv:'BV1Cb411t7h8',title:'60.【必修二】【曲线运动】小船过河',min:32.5,play:5109637,star:2,topics:['曲线运动与抛体'],note:'合成与分解最典型的应用场景，一节课把矢量分解讲透。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.2',secName:'运动的合成与分解',type:'模型',t:'莫荒年',bv:'BV1cYe4zLEcY',title:'90%的关联速度题都能秒杀的口诀',min:17.2,play:27496,star:3,topics:['曲线运动与抛体'],note:'关联速度是他模型课里的高频条目，口诀化拆解适合中档题提速。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.4',secName:'抛体运动的规律',type:'概念',t:'黄夫人',bv:'BV1qb411i7aj',title:'62.【必修二】【平抛运动】基础平抛',min:24.3,play:4436492,star:2,topics:['曲线运动与抛体'],note:'平抛的分解思路从这里建立，是整章的主干课。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.4',secName:'抛体运动的规律',type:'概念',t:'黄夫人',bv:'BV1qb411i7gF',title:'63.【必修二】【平抛运动】带角度平抛',min:24.5,play:3893441,star:3,topics:['曲线运动与抛体'],note:'斜面平抛是本章最难的一类，单独用一集。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.4',secName:'抛体运动的规律',type:'模型',t:'莫荒年',bv:'BV1p9bQzuEMY',title:'学得最爽的一节课！斜面平抛！秒了！',min:19.4,play:5727,star:3,topics:['曲线运动与抛体'],note:'同一难点的模型化处理，可与黄夫人的讲法做对比备课。'},
+{bk:'必修第二册',ch:5,chName:'抛体运动',sec:'5.4',secName:'抛体运动的规律',type:'特批',t:'晴姐',bv:'BV12UpbeGEAD',title:'一看就懂，平抛运动知识大盘点',min:0,play:542214,star:1,topics:['曲线运动与抛体'],note:'特批换人：知识盘点式讲法，适合课前五分钟给学生过一遍框架。'},
+
+/* ---------- 必修第二册 第6章 ---------- */
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.1',secName:'圆周运动',type:'概念',t:'黄夫人',bv:'BV1ib411e7kg',title:'66.【必修二】【圆周运动】基础概念介绍',min:21.1,play:4536859,star:1,topics:['圆周运动'],note:'线速度、角速度、周期三者的换算关系讲得最清楚。'},
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.3',secName:'向心力 向心加速度',type:'概念',t:'黄夫人',bv:'BV1ub411v7dt',title:'68.【必修二】【圆周运动】向心力与向心加速度',min:26.8,play:4261039,star:2,topics:['圆周运动'],note:'向心力是效果力这个关键点在这一集被反复强调。'},
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.4',secName:'生活中的圆周运动',type:'概念',t:'黄夫人',bv:'BV1ib411e7V8',title:'67.【必修二】【圆周运动】传动装置',min:18.5,play:3127556,star:2,topics:['圆周运动'],note:'同轴与皮带传动的区别，考试里几乎每年都考。'},
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.4',secName:'生活中的圆周运动',type:'概念',t:'黄夫人',bv:'BV1pb411E7jB',title:'71.【必修二】【圆周运动】圆锥摆模型特点',min:27.3,play:2961651,star:3,topics:['圆周运动'],note:'圆锥摆是竖直平面圆周的前置，受力分析路径清晰。'},
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.4',secName:'生活中的圆周运动',type:'模型',t:'莫荒年',bv:'BV1gi3JzSEsy',title:'竖直圆周运动模型大全',min:24,play:14036,star:3,topics:['圆周运动'],note:'竖直圆周的模型库，最高点临界条件的几种变形一次收齐。'},
+{bk:'必修第二册',ch:6,chName:'圆周运动',sec:'6.4',secName:'生活中的圆周运动',type:'特批',t:'晴姐',bv:'BV1PwDgB8EQH',title:'水平圆盘临界超全总结',min:0,play:55719,star:3,topics:['圆周运动'],note:'特批换人：圆盘临界在教材里着墨不多，但月考高频出现。'},
+
+/* ---------- 必修第二册 第7章 ---------- */
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.1',secName:'行星的运动',type:'概念',t:'黄夫人',bv:'BV1wb41147Gr',title:'81.【必修二】【万有引力与航天】开普勒三大定律',min:15.1,play:3036093,star:2,topics:['万有引力与航天'],note:'三大定律的表述与适用条件，是整章的起点。'},
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.2',secName:'万有引力定律',type:'概念',t:'黄夫人',bv:'BV1Kb41147A4',title:'82.【必修二】【万有引力与航天】万有引力定律',min:6.8,play:3187290,star:2,topics:['万有引力与航天'],note:'不到七分钟，适合课堂内嵌播放。'},
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.2',secName:'万有引力定律',type:'特批',t:'夏梦迪',bv:'BV1B5XsBeEUp',title:'万有引力有大坑！从双星到拉格朗日点',min:50.8,play:3182903,star:3,topics:['万有引力与航天'],note:'特批换人：他力学合集里播放最高的一条，双星与拉格朗日点是压轴常客。'},
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.4',secName:'宇宙航行',type:'概念',t:'黄夫人',bv:'BV1vb411p78x',title:'87.【必修二】【万有引力与航天】同步卫星',min:10.4,play:2313093,star:2,topics:['万有引力与航天'],note:'同步卫星的五个一定，是选择题的标准考点。'},
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.4',secName:'宇宙航行',type:'概念',t:'黄夫人',bv:'BV1zb411u7CJ',title:'93.【必修二】【万有引力与航天】变轨',min:25.8,play:2094191,star:3,topics:['万有引力与航天'],note:'变轨问题的速度与能量比较，讲得最完整的一集。'},
+{bk:'必修第二册',ch:7,chName:'万有引力与宇宙航行',sec:'7.4',secName:'宇宙航行',type:'模型',t:'莫荒年',bv:'BV1UUhszyEFz',title:'2条核心结论，3s秒掉双星模型',min:12.9,play:4516,star:3,topics:['万有引力与航天'],note:'双星模型的结论化处理，适合做课堂速记卡。'},
+
+/* ---------- 必修第二册 第8章 ---------- */
+{bk:'必修第二册',ch:8,chName:'机械能守恒定律',sec:'8.1',secName:'功与功率',type:'概念',t:'黄夫人',bv:'BV1J4411i7Cw',title:'104.【必修二】【功与能】功率基础概念',min:11.2,play:2537463,star:1,topics:['功与能'],note:'平均功率与瞬时功率的区分，短课适合插入新课。'},
+{bk:'必修第二册',ch:8,chName:'机械能守恒定律',sec:'8.1',secName:'功与功率',type:'模型',t:'莫荒年',bv:'BV1ZDbpzmEwE',title:'汽车启动2种阶段！3大考点！一节课拿捏',min:19.4,play:13237,star:3,topics:['功与能'],note:'恒定功率与恒定牵引力两种启动，本章最典型的综合模型。'},
+{bk:'必修第二册',ch:8,chName:'机械能守恒定律',sec:'8.3',secName:'动能和动能定理',type:'概念',t:'黄夫人',bv:'BV1D4411i7Ur',title:'108.【必修二】【动能定理】基础概念',min:13.7,play:3938861,star:2,topics:['功与能'],note:'动能定理的建立过程，是能量观点的第一次正式登场。'},
+{bk:'必修第二册',ch:8,chName:'机械能守恒定律',sec:'8.3',secName:'动能和动能定理',type:'特批',t:'夏梦迪',bv:'BV17UQwYzEh9',title:'再救你一命~粉碎高考压轴题！动能定理你从来都没看懂',min:41.6,play:455809,star:3,topics:['功与能'],note:'特批换人：从命题人视角重讲动能定理，适合作为压轴题备课参考。'},
+{bk:'必修第二册',ch:8,chName:'机械能守恒定律',sec:'8.4',secName:'机械能守恒定律',type:'概念',t:'黄夫人',bv:'BV1z4411e7eG',title:'120.【必修二】【机械能守恒】机械能守恒条件',min:18.4,play:3447247,star:2,topics:['功与能'],note:'守恒条件的判断方法，比罗列结论更实用。'},
+
+/* ---------- 实验专题 ---------- */
+{bk:'实验专题',ch:1,chName:'力学实验',sec:'E1',secName:'探究加速度与力、质量的关系',type:'实验',t:'跳跳学长',bv:'BV1h14y1E7PP',title:'【必修1系统课】60.探究加速度与力、质量的关系',min:46.7,play:899276,star:3,topics:['实验方法'],note:'牛二实验的八大考点集中在这条，平衡摩擦力与化曲为直讲得最细。'},
+{bk:'实验专题',ch:1,chName:'力学实验',sec:'E2',secName:'验证平行四边形定则',type:'实验',t:'跳跳学长',bv:'BV1z24y127KA',title:'【必修1系统课】45.验证平行四边形定则',min:22.6,play:443129,star:2,topics:['实验方法'],note:'作图法与弹簧测力计读数的易错点都覆盖了。'},
+{bk:'实验专题',ch:1,chName:'力学实验',sec:'E3',secName:'探究弹力与弹簧伸长的关系',type:'实验',t:'跳跳学长',bv:'BV1hG411A7Nx',title:'【必修1系统课】37.探究弹力与弹簧伸长的关系',min:23.4,play:344953,star:2,topics:['实验方法'],note:'胡克定律实验的图像处理与误差来源。'},
+{bk:'实验专题',ch:2,chName:'实验方法',sec:'E4',secName:'仪器读数',type:'实验',t:'晴姐',bv:'BV1hhtyeBETC',title:'四大坑？直接跨过！掌握仪器读数的满分技巧',min:0,play:467447,star:2,topics:['实验方法'],note:'读数类丢分最冤，这条把四大坑一次排掉，适合实验课前统一过一遍。'},
+{bk:'实验专题',ch:2,chName:'实验方法',sec:'E5',secName:'纸带与牛二实验融合',type:'实验',t:'夏梦迪',bv:'BV1kY2eBDEdr',title:'力学实验地基！打点计时器验证牛二律',min:40.4,play:104637,star:3,topics:['实验方法'],note:'特批换人：把纸带处理与牛二实验串成一条线，适合实验专题复习课。'},
+
+/* ================= 必修第三册 ================= */
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.1',secName:'电荷',type:'概念',t:'黄夫人',bv:'BV1m4411w7Yo',title:'142.【选修3-1】【电场】电荷和元电荷',min:11,play:4402186,star:1,topics:['静电场与电容器'],note:'原视频按旧教材选修3-1编号，内容是电荷守恒与元电荷，与本节完全对应。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.1',secName:'电荷',type:'习题',t:'跳跳学长',bv:'BV1eZ4y1h7wi',title:'【必修3系统课】1.电荷量、元电荷、电荷守恒',min:47.2,play:3802190,star:1,topics:['静电场与电容器'],note:'跳跳学长的必修三系统课是新教材编号，可直接对上 9.1，适合作为新授主线。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.2',secName:'库仑定律',type:'概念',t:'黄夫人',bv:'BV1Q4411w7fr',title:'144.【选修3-1】【电场】库仑定律',min:10.1,play:4548523,star:2,topics:['静电场与电容器'],note:'十分钟讲完平方反比与方向判断，适合课上直接嵌入。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.2',secName:'库仑定律',type:'习题',t:'黄夫人',bv:'BV17t41177TQ',title:'152.【选修3-1】【电场】库仑定律三点共线',min:8.6,play:3309521,star:3,topics:['静电场与电容器'],note:'三点共线是库仑定律唯一的典型难题，独立一集正好当堂练。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.3',secName:'电场 电场强度',type:'概念',t:'黄夫人',bv:'BV1Q4411w7hM',title:'145.【选修3-1】【电场】电场与电场强度',min:16.9,play:6383134,star:2,topics:['静电场与电容器'],note:'全册播放最高的一条，场的物质性讲得最直白，是新授首选。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.3',secName:'电场 电场强度',type:'模型',t:'莫荒年',bv:'BV1bdn9zTE17',title:'高二电场强度的公式梳理、概念、解题思路',min:15.2,play:2616,star:2,topics:['静电场与电容器'],note:'三个场强公式的适用场景一次分清，正是中档题最常混的地方。'},
+{bk:'必修第三册',ch:9,chName:'静电场及其应用',sec:'9.4',secName:'静电的防止与利用',type:'概念',t:'黄夫人',bv:'BV1FE411X7MD',title:'188.【选修3-1】【静电屏蔽】总结和解题结论',min:11.4,play:1872052,star:2,topics:['静电场与电容器'],note:'静电屏蔽在教材里篇幅短但考得细，这条把结论直接给全。'},
+
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.1',secName:'电势能和电势',type:'概念',t:'跳跳学长',bv:'BV1k54y1d7Qr',title:'【必修3系统课】13.电势能与功能关系',min:28.5,play:922471,star:3,topics:['静电场与电容器'],note:'特批换人：黄夫人合集内无电势能独立条目，由跳跳学长补位，且用功能关系讲更顺。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.1',secName:'电势能和电势',type:'特批',t:'莫荒年',bv:'BV19xWEzDEZN',title:'直击电势能，得分超轻松',min:14.6,play:5800,star:2,topics:['静电场与电容器'],note:'特批换人：电势能是本节最难建立直觉的点，他的拆法适合做第二遍梳理。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.2',secName:'电势差',type:'概念',t:'黄夫人',bv:'BV1c4411D796',title:'164.【选修3-1】【电场】电势差与等势面',min:13.8,play:3238432,star:2,topics:['静电场与电容器'],note:'把电势差与等势面放在一集，避免学生把两个概念割裂。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.3',secName:'电势差与电场强度的关系',type:'概念',t:'黄夫人',bv:'BV1b44119762',title:'170.【选修3-1】【匀强电场】找隐藏等势面',min:12,play:1620967,star:3,topics:['静电场与电容器'],note:'U=Ed 的应用几乎都以「找等势面」的形式出现，这条直接教找法。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.4',secName:'电容器的电容',type:'概念',t:'黄夫人',bv:'BV1Z4411C7xH',title:'174.【选修3-1】【电场】电容器及电容',min:21,play:3382465,star:2,topics:['静电场与电容器'],note:'电容的定义式与决定式分开讲，避免混用。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.4',secName:'电容器的电容',type:'模型',t:'莫荒年',bv:'BV1e8yEBDEvf',title:'电容器模型又杂又乱，公式不会用？年哥四句话直击核心',min:22.2,play:2527,star:3,topics:['静电场与电容器'],note:'动态电容题本质是「谁不变」的判断，四句话把分类做完了。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.5',secName:'带电粒子在电场中的运动',type:'概念',t:'黄夫人',bv:'BV1NJ41137wQ',title:'177.【选修3-1】【电场】加速电场',min:15.3,play:3361157,star:2,topics:['静电场与电容器'],note:'加速与偏转分开两集讲，本条是加速，逻辑最干净。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.5',secName:'带电粒子在电场中的运动',type:'习题',t:'黄夫人',bv:'BV1EJ41137Er',title:'178.【选修3-1】【电场】加速电场是否穿出',min:15.6,play:2324303,star:3,topics:['静电场与电容器'],note:'「能否穿出」是本题型的唯一门槛，单独一集讲判断条件。'},
+{bk:'必修第三册',ch:10,chName:'静电场中的能量',sec:'10.5',secName:'带电粒子在电场中的运动',type:'特批',t:'夏梦迪',bv:'BV1Dw4m1Z7oo',title:'90分钟速通电场基本概念、方法公式、技巧结论',min:94.8,play:291482,star:3,topics:['静电场与电容器'],note:'特批换人：整章串讲型，适合你在章节复习课上做框架参考，不宜作为单节新授。'},
+
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.1',secName:'电源和电流',type:'概念',t:'黄夫人',bv:'BV1oE411S7p4',title:'192.【选修3-1】【高中电路】电流',min:11.7,play:3645806,star:1,topics:['恒定电流'],note:'从电荷定向移动到电流定义，起点讲得稳。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.2',secName:'导体的电阻',type:'概念',t:'黄夫人',bv:'BV1JJ411F76m',title:'201.【选修3-1】【高中电路】伏安特性曲线',min:18.8,play:2531602,star:2,topics:['恒定电流'],note:'线性与非线性元件的图像区别，是后续所有电路题的基础。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.3',secName:'导体电阻率的测量',type:'实验',t:'跳跳学长',bv:'BV1AG4y1a7Ui',title:'【必修3系统课】62.伏安法测电阻率',min:19.7,play:658945,star:3,topics:['实验方法'],note:'新教材编号直接对上本节，内接外接的选择逻辑讲得清。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.3',secName:'导体电阻率的测量',type:'特批',t:'夏梦迪',bv:'BV17oQ6YmE61',title:'电学实验所有测电阻的方法你都会了？',min:48.9,play:761281,star:3,topics:['实验方法'],note:'特批换人：把测电阻的各种方法一次收齐，适合实验专题课做总纲。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.4',secName:'串联电路和并联电路',type:'概念',t:'黄夫人',bv:'BV1FE411D7HH',title:'194.【选修3-1】【高中电路】串并联电路的规律',min:9.8,play:3395987,star:1,topics:['恒定电流'],note:'不到十分钟讲完串并联六条规律，短课型首选。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.4',secName:'串联电路和并联电路',type:'模型',t:'莫荒年',bv:'BV1AAUDBPEcW',title:'《电路与电路的串并联》这节课看完，0基础也能懂的提分逻辑',min:19.3,play:2714,star:2,topics:['恒定电流'],note:'把串并联当成「等效替换」来拆，比背规律更容易迁移。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.5',secName:'实验：练习使用多用电表',type:'实验',t:'跳跳学长',bv:'BV1gW4y1Y7mo',title:'【必修3系统课】60.多用电表-欧姆表原理',min:32.3,play:1491721,star:3,topics:['实验方法'],note:'欧姆表刻度不均匀的原理讲透，学生才不会把读数当算术。'},
+{bk:'必修第三册',ch:11,chName:'电路及其应用',sec:'11.5',secName:'实验：练习使用多用电表',type:'实验',t:'跳跳学长',bv:'BV1XT411w77E',title:'【必修3系统课】61.多用电表-步骤和读数',min:52.9,play:1051376,star:3,topics:['实验方法'],note:'与上一条配套：先原理再步骤，两条合起来就是一节完整实验课。'},
+
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.1',secName:'电路中的能量转化',type:'概念',t:'黄夫人',bv:'BV13J411F7gk',title:'202.【选修3-1】【高中电路】焦耳定律',min:14.6,play:2485532,star:2,topics:['恒定电流'],note:'纯电阻与非纯电阻的能量分配，是本节唯一的坑。'},
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.2',secName:'闭合电路的欧姆定律',type:'概念',t:'黄夫人',bv:'BV1SE411h71j',title:'203.【选修3-1】【高中电路】认识闭合电路',min:11.2,play:2423525,star:2,topics:['恒定电流'],note:'路端电压随外电阻变化的定性关系，从这里建立。'},
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.2',secName:'闭合电路的欧姆定律',type:'习题',t:'黄夫人',bv:'BV1SE411h7se',title:'208.【选修3-1】【高中电路】闭合电路的计算',min:15.5,play:1880382,star:3,topics:['恒定电流'],note:'动态电路分析的题型入口，配上面一集正好一节。'},
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.2',secName:'闭合电路的欧姆定律',type:'特批',t:'莫荒年',bv:'BV1Dgsg6kEaq',title:'闭合电路欧姆定律只会背U=E-Ir？你根本没学明白',min:33.9,play:2011,star:3,topics:['恒定电流'],note:'特批换人：从「为什么是这个式子」入手，适合给听懂但不会用的学生补一遍。'},
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.3',secName:'电池电动势和内阻的测量',type:'实验',t:'黄夫人',bv:'BV1ZE411S7Rj',title:'193.【选修3-1】【高中电路】电动势与内阻',min:13.2,play:3181662,star:2,topics:['实验方法'],note:'电动势概念与测量方法合并讲，前后衔接自然。'},
+{bk:'必修第三册',ch:12,chName:'电能 能量守恒定律',sec:'12.3',secName:'电池电动势和内阻的测量',type:'特批',t:'夏梦迪',bv:'BV1uc411x7GC',title:'伏安法测电源电动势和内阻，掌握截距式原理',min:24.6,play:362705,star:3,topics:['实验方法'],note:'特批换人：截距式与误差来源是他讲得最细的一类，适合实验题专项。'},
+
+{bk:'必修第三册',ch:13,chName:'电磁感应与电磁波初步',sec:'13.1',secName:'磁场 磁感线',type:'概念',t:'跳跳学长',bv:'BV13B4y1L7iG',title:'【必修3系统课】66.磁场、磁感线',min:24,play:1018397,star:1,topics:['磁场与电磁感应'],note:'特批换人：黄夫人该内容分散在旧教材选修3-1中编号靠后，新授主线用跳跳的新教材版本更对齐。'},
+{bk:'必修第三册',ch:13,chName:'电磁感应与电磁波初步',sec:'13.2',secName:'磁感应强度 磁通量',type:'概念',t:'黄夫人',bv:'BV1JJ411W7ix',title:'【选修3-2电磁感应】【磁通量】1.回顾磁通量',min:15,play:3396953,star:2,topics:['磁场与电磁感应'],note:'磁通量的「有效面积」是易错点，这条反复强调。'},
+{bk:'必修第三册',ch:13,chName:'电磁感应与电磁波初步',sec:'13.3',secName:'电磁感应现象及应用',type:'概念',t:'黄夫人',bv:'BV1JJ411W7kY',title:'【选修3-2电磁感应】【感应电流】2.感应电流的产生条件',min:14.3,play:2530836,star:2,topics:['磁场与电磁感应'],note:'「磁通量变化」才是本质条件，这条把常见的四个误判一次排掉。'},
+
+/* ================= 选择性必修第一册 ================= */
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.1',secName:'动量 动量定理',type:'概念',t:'跳跳学长',bv:'BV1AL4y1P7wB',title:'【动量模块系统课】1.动量的概念',min:26.4,play:4007593,star:1,topics:['动量与碰撞'],note:'来源更正：此为跳跳学长的动量模块系统课第一讲，此前误标为黄夫人；与本节黄夫人的「冲量」一条配套使用。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.1',secName:'动量 动量定理',type:'概念',t:'黄夫人',bv:'BV1W4411J7sq',title:'124.【选修3-5】【动量守恒】冲量',min:11.3,play:3887746,star:2,topics:['动量与碰撞'],note:'冲量是动量定理的前置，独立一集便于切割。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.2',secName:'动量定理',type:'习题',t:'黄夫人',bv:'BV1W4411J7bi',title:'127.【选修3-5】【动量守恒】动量定理应用',min:14.7,play:3511571,star:2,topics:['动量与碰撞'],note:'平均冲击力的估算题全在这一条，是动量定理的主要考法。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.2',secName:'动量定理',type:'特批',t:'夏梦迪',bv:'BV1sd4ceBEP7',title:'一个公式绝杀动量压轴大题',min:21.1,play:132427,star:3,topics:['动量与碰撞'],note:'特批换人：从压轴题反推动量定理的用法，适合二轮备课参考。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.3',secName:'动量守恒定律',type:'概念',t:'黄夫人',bv:'BV1D4411j7ud',title:'128.【选修3-5】【动量守恒】动量守恒判断',min:32.4,play:4176241,star:2,topics:['动量与碰撞'],note:'「系统受外力为零」的判断是本节全部难点，这条讲得最细。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.5',secName:'弹性碰撞和非弹性碰撞',type:'概念',t:'黄夫人',bv:'BV1N441177CW',title:'132.【选修3-5】【动量守恒】弹性碰撞',min:23.8,play:2875623,star:3,topics:['动量与碰撞'],note:'弹性碰撞的结论式推导完整，直接背结论容易忘，这条给了来路。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.5',secName:'弹性碰撞和非弹性碰撞',type:'模型',t:'夏梦迪',bv:'BV1oHXNYmE5Y',title:'完全弹碰还能这么做？80分学生都不会的动量偷分技巧',min:28.4,play:131721,star:3,topics:['动量与碰撞'],note:'特批换人：完全弹性碰撞的速解模型，正好对应你要的中档偏上题型。'},
+{bk:'选择性必修第一册',ch:1,chName:'动量守恒定律',sec:'1.6',secName:'反冲现象 火箭',type:'概念',t:'跳跳学长',bv:'BV1fZ4y1e7KN',title:'【动量模块系统课】8.反冲问题-基础篇',min:28.6,play:755450,star:2,topics:['动量与碰撞'],note:'特批换人：黄夫人该节分散在旧编号中不易定位，跳跳的模块化命名更清楚。'},
+
+{bk:'选择性必修第一册',ch:2,chName:'机械振动',sec:'2.1',secName:'简谐运动',type:'概念',t:'黄夫人',bv:'BV1QP4y1P7jT',title:'【简谐运动】1.概念铺垫',min:28.9,play:3752882,star:2,topics:['机械振动与机械波'],note:'从往复运动到回复力，铺垫做得最扎实，是他简谐运动系列的第一集。'},
+{bk:'选择性必修第一册',ch:2,chName:'机械振动',sec:'2.2',secName:'简谐运动的描述',type:'概念',t:'黄夫人',bv:'BV1Lq4y1F7Dc',title:'【简谐运动】5.求解振幅',min:22.6,play:1911317,star:2,topics:['机械振动与机械波'],note:'振幅与周期的求解在这一集，图像读法随之建立。'},
+{bk:'选择性必修第一册',ch:2,chName:'机械振动',sec:'2.4',secName:'单摆',type:'概念',t:'黄夫人',bv:'BV1SL4y1G7Ch',title:'【简谐运动】13.单摆公式推导',min:17.2,play:1208218,star:2,topics:['机械振动与机械波'],note:'周期公式的推导过程完整，避免学生只记结论。'},
+{bk:'选择性必修第一册',ch:2,chName:'机械振动',sec:'2.5',secName:'实验：用单摆测量重力加速度',type:'实验',t:'黄夫人',bv:'BV1Ur4y1J7go',title:'【简谐运动】18.单摆测重力加速度',min:20,play:1037718,star:2,topics:['实验方法'],note:'摆长测量与周期计时的误差来源讲得清楚，实验题直接可用。'},
+{bk:'选择性必修第一册',ch:2,chName:'机械振动',sec:'2.6',secName:'受迫振动 共振',type:'概念',t:'黄夫人',bv:'BV1434y1a7LP',title:'【简谐运动】19.受迫振动与共振',min:11.8,play:1285468,star:2,topics:['机械振动与机械波'],note:'共振曲线与固有频率的关系，一集讲完，篇幅经济。'},
+
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.1',secName:'波的形成',type:'概念',t:'黄夫人',bv:'BV1GY411F7Cw',title:'【机械波】1.横波与纵波',min:18.7,play:2472288,star:1,topics:['机械振动与机械波'],note:'横波纵波的区分是波的第一道门，他的机械波系列从这里开始。'},
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.2',secName:'波的描述',type:'概念',t:'黄夫人',bv:'BV12a41177gj',title:'【机械波】2.波的描述',min:24.3,play:2162438,star:2,topics:['机械振动与机械波'],note:'波长、频率、波速三者的关系在这一集建立，是整章主课。'},
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.2',secName:'波的描述',type:'习题',t:'黄夫人',bv:'BV1yY4y157jt',title:'【机械波】3.波的传播方向',min:18.8,play:2381156,star:2,topics:['机械振动与机械波'],note:'传播方向与质点振动方向的互推，是本节最高频的题型。'},
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.2',secName:'波的描述',type:'特批',t:'夏梦迪',bv:'BV1f729BYEJ9',title:'机械振动与机械波的最终答案！一口气讲穿考点',min:139.1,play:341042,star:3,topics:['机械振动与机械波'],note:'特批换人：两章合并的长串讲，作为章节复习课的整体框架来用。'},
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.4',secName:'波的干涉',type:'概念',t:'黄夫人',bv:'BV1ZF4115791',title:'【机械波】10.波的干涉',min:15.8,play:1918336,star:3,topics:['机械振动与机械波'],note:'加强点与减弱点的判断条件，这条讲得最省时间。'},
+{bk:'选择性必修第一册',ch:3,chName:'机械波',sec:'3.5',secName:'多普勒效应',type:'概念',t:'黄夫人',bv:'BV1PY4y1x7jL',title:'【机械波】13.多普勒效应',min:10.2,play:1065232,star:1,topics:['机械振动与机械波'],note:'十分钟搞定，适合作课堂收尾。'},
+
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.1',secName:'光的折射',type:'概念',t:'黄夫人',bv:'BV1UN4y1g7ag',title:'【光】3.折射定律',min:21.4,play:1933901,star:2,topics:['光学'],note:'折射率的两种定义与测量思路在这一集，是几何光学的起点。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.1',secName:'光的折射',type:'特批',t:'夏梦迪',bv:'BV1fm421V7ow',title:'高中物理知识板块——光学知识串讲',min:104.4,play:278893,star:3,topics:['光学'],note:'特批换人：光学全章串讲，适合复习课与命题角度参考。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.2',secName:'全反射',type:'概念',t:'黄夫人',bv:'BV1434y1n7tT',title:'【光】4.全反射',min:15.7,play:2034185,star:2,topics:['光学'],note:'临界角与光密光疏的判断，是全反射唯一的核心。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.3',secName:'光的干涉',type:'概念',t:'黄夫人',bv:'BV1MG4y1v7zu',title:'【光】10.双缝干涉',min:23.3,play:2675561,star:3,topics:['光学'],note:'条纹间距公式的推导与各量关系，这条讲得最完整。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.3',secName:'光的干涉',type:'概念',t:'黄夫人',bv:'BV1NW4y1a7JC',title:'【光】11.薄膜干涉',min:25.5,play:2279686,star:3,topics:['光学'],note:'与双缝干涉配套，薄膜干涉的应用（增透膜、检查平整度）单独一集。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.3',secName:'光的干涉',type:'特批',t:'夏梦迪',bv:'BV18HKse4E4L',title:'彻底学透光的双缝干涉',min:34.2,play:314547,star:3,topics:['光学'],note:'特批换人：双缝干涉的深层推导，适合给拔高学生补一遍。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.4',secName:'实验：用双缝干涉测量光的波长',type:'实验',t:'跳跳学长',bv:'BV16s4y1P7ax',title:'【光学系统课】8.用双缝干涉测量光的波长',min:49.2,play:713515,star:3,topics:['实验方法'],note:'来源更正：此为跳跳学长的光学系统课，此前误标为黄夫人；数据处理与仪器调节覆盖完整。'},
+{bk:'选择性必修第一册',ch:4,chName:'光',sec:'4.6',secName:'光的偏振 激光',type:'概念',t:'黄夫人',bv:'BV1iv4y1F77S',title:'【光】14.光的偏振',min:13,play:1284427,star:1,topics:['光学'],note:'偏振是横波独有的性质，这条把「为什么能证明是横波」讲清了。'},
+
+/* ================= 选择性必修第二册 ================= */
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.1',secName:'磁场对通电导线的作用力',type:'概念',t:'黄夫人',bv:'BV1xJ411X7E8',title:'227.【选修3-1】【安培力】等效长度',min:21.7,play:2534110,star:2,topics:['磁场与电磁感应'],note:'等效长度是安培力方向判断之外的第二个坑，独立成集。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.1',secName:'磁场对通电导线的作用力',type:'习题',t:'黄夫人',bv:'BV1tJ411X7gb',title:'229.【选修3-1】【安培力】电流间的相互作用',min:9.9,play:1714948,star:2,topics:['磁场与电磁感应'],note:'平行通电导线的相互作用，是安培力最典型的应用情境。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.2',secName:'磁场对运动电荷的作用力',type:'概念',t:'跳跳学长',bv:'BV1WG4y167gY',title:'【必修3系统课】74.洛伦兹力',min:32.2,play:893609,star:2,topics:['磁场与电磁感应'],note:'特批换人：黄夫人洛伦兹力分散在旧编号尾部，跳跳的新教材编号更便于对表。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.2',secName:'磁场对运动电荷的作用力',type:'模型',t:'莫荒年',bv:'BV1NLvhB7ELE',title:'洛伦兹力搞不懂的，这里集合！',min:7.8,play:6438,star:2,topics:['磁场与电磁感应'],note:'八分钟的口诀式拆解，适合当堂记忆点。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.3',secName:'带电粒子在匀强磁场中的运动',type:'概念',t:'跳跳学长',bv:'BV1DY4y1u7db',title:'【必修3系统课】75.带电粒子在匀强磁场中的运动',min:34.4,play:1184816,star:3,topics:['磁场与电磁感应'],note:'半径与周期公式的来源，以及圆心确定的三种方法，都在这一集。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.3',secName:'带电粒子在匀强磁场中的运动',type:'特批',t:'晴姐',bv:'BV1XVCFz1EsT',title:'搞定三类动态圆！磁场全套解题套路',min:0,play:143035,star:3,topics:['磁场与电磁感应'],note:'特批换人：动态圆是本节压轴题的固定形态，她按三类分好了，时长未取到。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.4',secName:'质谱仪与回旋加速器',type:'概念',t:'跳跳学长',bv:'BV1C14y1a7ot',title:'【必修3系统课】85.质谱仪',min:39.7,play:524095,star:3,topics:['磁场与电磁感应'],note:'质谱仪是组合场的第一类应用，先讲结构再讲方程。'},
+{bk:'选择性必修第二册',ch:1,chName:'安培力与洛伦兹力',sec:'1.4',secName:'质谱仪与回旋加速器',type:'概念',t:'跳跳学长',bv:'BV1oe411T7js',title:'【必修3系统课】86.回旋加速器',min:57.4,play:512177,star:3,topics:['磁场与电磁感应'],note:'与质谱仪配套的另一类组合场，最大动能与加速次数的关系在这里。'},
+
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.1',secName:'楞次定律',type:'概念',t:'黄夫人',bv:'BV1JJ411W7ra',title:'【选修3-2电磁感应】【楞次定律1】3.感应电流的方向判断',min:17,play:3954538,star:2,topics:['磁场与电磁感应'],note:'右手定则与楞次定律的分工讲得很清楚，是本节主课。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.1',secName:'楞次定律',type:'习题',t:'黄夫人',bv:'BV1JJ411W7zF',title:'【选修3-2电磁感应】【楞次定律2】4.楞次定律的基础应用',min:7.4,play:2380878,star:2,topics:['磁场与电磁感应'],note:'七分钟的应用课，适合当堂练习讲解。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.2',secName:'法拉第电磁感应定律',type:'概念',t:'跳跳学长',bv:'BV1oG4y127Fb',title:'【电磁感应系统课】7.法拉第电磁感应定律',min:28.2,play:933494,star:3,topics:['磁场与电磁感应'],note:'特批换人：新教材编号体系更易对齐，定律的两种表达讲得清楚。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.2',secName:'法拉第电磁感应定律',type:'习题',t:'跳跳学长',bv:'BV1tg411x7fT',title:'【电磁感应系统课】10.感应电动势+电路分析',min:34.5,play:570973,star:3,topics:['磁场与电磁感应'],note:'「电磁感应＋电路」是本章综合题的标准结构，这条是最直接的入口。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.2',secName:'法拉第电磁感应定律',type:'特批',t:'夏梦迪',bv:'BV1uo6iBHEJ6',title:'电磁感应避坑指南！出题老头的隐蔽陷阱全揪出',min:45.1,play:584772,star:3,topics:['磁场与电磁感应'],note:'特批换人：从易错陷阱反推考点，适合做章节讲评课的素材。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.3',secName:'涡流、电磁阻尼和电磁驱动',type:'概念',t:'跳跳学长',bv:'BV1g8411u7N4',title:'【电磁感应系统课】32.涡流与电磁阻尼',min:32.9,play:861498,star:2,topics:['磁场与电磁感应'],note:'换人说明：原挂黄夫人自感课，与 2.4 内容重复；本节改用跳跳学长专讲涡流与电磁阻尼的一条。'},
+{bk:'选择性必修第二册',ch:2,chName:'电磁感应',sec:'2.4',secName:'互感和自感',type:'概念',t:'黄夫人',bv:'BV1YZ4y1x7ZF',title:'【选修3-2电磁感应】【自感现象1】29.自感解题介绍',min:17.6,play:1622997,star:3,topics:['磁场与电磁感应'],note:'通电与断电自感的电路分析，本节只保留这一条，删去了与交流电重复的一条。'},
+
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.1',secName:'交变电流',type:'概念',t:'黄夫人',bv:'BV1UA411b7JM',title:'【选修3-2交流电】【基础概念】1.交流电的介绍',min:21.1,play:6530289,star:2,topics:['交变电流与电磁波'],note:'全站播放最高的一条交流电课，六百万量级，起手必用。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.1',secName:'交变电流',type:'概念',t:'黄夫人',bv:'BV1AZ4y147FN',title:'【选修3-2交流电】【基础概念】2.中性面及其特点',min:21.6,play:2357299,star:3,topics:['交变电流与电磁波'],note:'中性面是交变电流第一个抽象概念，单独一集讲，不算啰嗦。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.2',secName:'交变电流的描述',type:'概念',t:'黄夫人',bv:'BV1of4y1U7QC',title:'【选修3-2交流电】【四值】4.有效值和平均值',min:8.8,play:1762488,star:2,topics:['交变电流与电磁波'],note:'四个值的区分是本节唯一的难点，八分钟讲完最经济。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.2',secName:'交变电流的描述',type:'习题',t:'黄夫人',bv:'BV1fZ4y1x7ze',title:'【选修3-2交流电】【四值】5.有效值的解题计算',min:19.4,play:1948315,star:2,topics:['交变电流与电磁波'],note:'与上一条配套，先辨概念再算，正好一节。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.3',secName:'变压器',type:'概念',t:'黄夫人',bv:'BV1Df4y1S7sq',title:'【选修3-2交流电】【变压器1】8.变压器的基础概念',min:17.4,play:2144987,star:2,topics:['交变电流与电磁波'],note:'电压比等于匝数比的成立条件，这条强调得最清楚。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.3',secName:'变压器',type:'特批',t:'晴姐',bv:'BV1tFn3zyEAm',title:'1个技巧讲透变压器原理+应用',min:0,play:69052,star:2,topics:['交变电流与电磁波'],note:'特批换人：口诀式讲法，可与黄夫人的推导课做方法对比，时长未取到。'},
+{bk:'选择性必修第二册',ch:3,chName:'交变电流',sec:'3.4',secName:'电能的输送',type:'概念',t:'黄夫人',bv:'BV1hV411d7YB',title:'【选修3-2交流电】【远距离输电1】16.远距离输电介绍',min:21.4,play:1459714,star:2,topics:['交变电流与电磁波'],note:'高压输电为何降压损耗，这条把因果链条走完整了。'},
+
+{bk:'选择性必修第二册',ch:4,chName:'电磁振荡与电磁波',sec:'4.1',secName:'电磁振荡',type:'概念',t:'跳跳学长',bv:'BV1kY4y1m7Mq',title:'【交变电流系统课】8.LC振荡电路',min:23.2,play:1124211,star:3,topics:['交变电流与电磁波'],note:'LC 振荡的四个阶段是本节全部内容，这条按阶段拆得很规整。'},
+{bk:'选择性必修第二册',ch:4,chName:'电磁振荡与电磁波',sec:'4.1',secName:'电磁振荡',type:'特批',t:'夏梦迪',bv:'BV1Vieu6uEBa',title:'高考物理实验题能有多阴？LC振荡回路+热学',min:19.8,play:12599,star:3,topics:['交变电流与电磁波'],note:'特批换人：跨模块组合题的典型形态，适合做压轴题备课参考。'},
+
+/* ================= 选择性必修第三册 ================= */
+{bk:'选择性必修第三册',ch:1,chName:'分子动理论',sec:'1.1',secName:'分子动理论的基本内容',type:'概念',t:'黄夫人',bv:'BV1Q741147hM',title:'【选修3-3】【分子动理论】2.微观量估算',min:14.8,play:1524342,star:2,topics:['热学'],note:'微观量估算（分子直径与数量级）是本节唯一的计算型考点。'},
+{bk:'选择性必修第三册',ch:1,chName:'分子动理论',sec:'1.2',secName:'实验：用油膜法估测油酸分子的大小',type:'实验',t:'黄夫人',bv:'BV1Z741147V4',title:'【选修3-3】【分子动理论】1.油膜法测分子直径',min:22.2,play:2981877,star:2,topics:['实验方法'],note:'油膜法是他热学系列里播放最高的一条，步骤与误差都覆盖了。'},
+{bk:'选择性必修第三册',ch:1,chName:'分子动理论',sec:'1.2',secName:'实验：用油膜法估测油酸分子的大小',type:'实验',t:'跳跳学长',bv:'BV1Us4y1A7aS',title:'【热学系统课】2.用油膜法估测油酸分子的大小',min:35,play:624046,star:2,topics:['实验方法'],note:'比黄夫人更细的一条，实验专题复习时可用它替代。'},
+
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.2',secName:'气体的等温变化',type:'概念',t:'黄夫人',bv:'BV117411N7AZ',title:'【选修3-3】【理想气体】24.三大实验定律',min:11.1,play:1546314,star:2,topics:['热学'],note:'三个气体定律在一集里对比讲，避免学生分开记、分不清。'},
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.2',secName:'气体的等温变化',type:'模型',t:'跳跳学长',bv:'BV1Qc411w7ff',title:'【热学系统课】液柱模型核心公式+分析方法',min:29.2,play:762234,star:3,topics:['热学'],note:'移正说明：原挂在 2.5「液体」下，实为气体压强求解，与活塞模型并列为气体题两种情境；同时改正老师归属为跳跳学长。'},
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.3',secName:'气体的等压变化和等容变化',type:'模型',t:'莫荒年',bv:'BV1wggozuE7f',title:'热学气体实验定律模型合集',min:59.8,play:7541,star:3,topics:['热学'],note:'一小时的气体模型合集，缸—活塞—液柱三类情境全覆盖，是他热学部分最成体系的一条。'},
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.3',secName:'气体的等压变化和等容变化',type:'习题',t:'跳跳学长',bv:'BV1qu411x7VP',title:'【热学系统课】等压双缸|教你双气缸必会的解题技巧',min:35.8,play:321962,star:3,topics:['热学'],note:'双气缸是气体定律的压轴形态，这条专门拆这一类。'},
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.4',secName:'固体',type:'概念',t:'黄夫人',bv:'BV137411M7VR',title:'【选修3-3】【物态】11.晶体与非晶体',min:25.6,play:867406,star:1,topics:['热学'],note:'晶体各向异性这部分容易被跳过，这条讲得比教材细。'},
+{bk:'选择性必修第三册',ch:2,chName:'气体、固体和液体',sec:'2.5',secName:'液体',type:'概念',t:'黄夫人',bv:'BV1j7411M7fz',title:'【选修3-3】【物态】12.液体-表面张力',min:14,play:856953,star:1,topics:['热学'],note:'表面张力与浸润现象的直观解释，适合作课堂导入。'},
+
+{bk:'选择性必修第三册',ch:3,chName:'热力学定律',sec:'3.2',secName:'热力学第一定律',type:'概念',t:'黄夫人',bv:'BV1Pk4y1o7Hs',title:'【选修3-3】【热力学三大定律】48.热力学第一定律',min:29.6,play:1873657,star:2,topics:['热学'],note:'ΔU=W+Q 的符号规则是他讲得最细的地方，也是学生最易错的地方。'},
+{bk:'选择性必修第三册',ch:3,chName:'热力学定律',sec:'3.2',secName:'热力学第一定律',type:'特批',t:'夏梦迪',bv:'BV19nmdBAExM',title:'高中热学破题焚诀！4个公式干穿全题型',min:43.1,play:216356,star:3,topics:['热学'],note:'特批换人：热学四个公式的题型化用法，正对你「中档题为主」的取向。'},
+{bk:'选择性必修第三册',ch:3,chName:'热力学定律',sec:'3.4',secName:'热力学第二定律',type:'概念',t:'黄夫人',bv:'BV1gk4y1o7aj',title:'【选修3-3】【热力学三大定律】50.热力学第二定律',min:20.3,play:985563,star:1,topics:['热学'],note:'第二定律偏概念题，这条把两种表述的关系讲清了。'},
+
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.1',secName:'普朗克黑体辐射理论',type:'概念',t:'黄夫人',bv:'BV1eA411t7Fg',title:'【选修3-5】【第二章】10.黑体辐射学前知识',min:21.1,play:2324805,star:2,topics:['近代物理'],note:'与必修三 13.5 能量量子化同源，此后按原子物理深入，不重复'},
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.2',secName:'光电效应',type:'概念',t:'黄夫人',bv:'BV1Gg4y1B7Rg',title:'【选修3-5】【第二章】13.光电效应现象介绍',min:12.6,play:2805914,star:2,topics:['近代物理'],note:'光电效应的四个规律在这一集，是本节的主干。'},
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.2',secName:'光电效应',type:'习题',t:'黄夫人',bv:'BV1nK4y1t7Zn',title:'【选修3-5】【第二章】14.光电效应实验电路',min:22.5,play:2689886,star:3,topics:['近代物理'],note:'遏止电压与电路图的结合，是光电效应的题型入口。'},
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.2',secName:'光电效应',type:'特批',t:'莫荒年',bv:'BV16C7q6JEAA',title:'高中物理，光电必考。10分钟考场不丢分',min:16.1,play:2288,star:2,topics:['近代物理'],note:'特批换人：十分钟的考点清单，适合考前快速过一遍。'},
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.3',secName:'原子的核式结构模型',type:'概念',t:'黄夫人',bv:'BV1cp4y1X7vm',title:'【选修3-5】【第三章】17.α粒子散射实验',min:17.4,play:1430620,star:2,topics:['近代物理'],note:'散射实验的现象与推论，是核式结构的唯一证据链。'},
+{bk:'选择性必修第三册',ch:4,chName:'原子结构和波粒二象性',sec:'4.4',secName:'氢原子光谱和玻尔的原子模型',type:'概念',t:'黄夫人',bv:'BV1k5411p7F9',title:'【选修3-5】【第三章】18.玻尔电子量子化轨道',min:17.3,play:1688390,star:3,topics:['近代物理'],note:'能级跃迁与光谱线的关系，本节全部计算都从这里出。'},
+
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.1',secName:'原子核的组成',type:'概念',t:'跳跳学长',bv:'BV1Nh411F7em',title:'【近代物理系统课】9.原子核的组成和三种射线',min:21.7,play:469347,star:1,topics:['近代物理'],note:'来源更正：此为跳跳学长的近代物理系统课，此前误标为黄夫人；三种射线的性质对比表在这一集。'},
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.2',secName:'放射性元素的衰变',type:'概念',t:'黄夫人',bv:'BV14v41167AT',title:'【选修3-5】【第四章】22.放射性元素衰变',min:20.2,play:1243131,star:2,topics:['近代物理'],note:'α、β 衰变的方程书写规则，是本节第一步。'},
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.2',secName:'放射性元素的衰变',type:'习题',t:'黄夫人',bv:'BV1vv41167ZA',title:'【选修3-5】【第四章】23.半衰期',min:10.7,play:993357,star:2,topics:['近代物理'],note:'半衰期只对大量原子核有意义，这条把常见误判点破了。'},
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.3',secName:'核力与结合能',type:'概念',t:'黄夫人',bv:'BV1t54y1B7bA',title:'【选修3-5完结】【第四章】26.结合能和比结合能',min:14.9,play:1418795,star:3,topics:['近代物理'],note:'比结合能曲线是本节核心图，这条讲得最清楚。'},
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.4',secName:'核裂变与核聚变',type:'概念',t:'黄夫人',bv:'BV1Kt4y197tT',title:'【选修3-5】【第四章】24.核反应方程',min:8.3,play:1084175,star:2,topics:['近代物理'],note:'裂变聚变题最终都落回方程配平，八分钟讲完最经济。'},
+{bk:'选择性必修第三册',ch:5,chName:'原子核',sec:'5.4',secName:'核裂变与核聚变',type:'习题',t:'跳跳学长',bv:'BV1JX4y1877e',title:'【近代物理系统课】12.四种核反应方程',min:16.4,play:413343,star:3,topics:['近代物理'],note:'来源更正：此为跳跳学长的近代物理系统课，此前误标为黄夫人；四种核反应的判别与书写是本节主要题型。'},
+
+/* ================= 实验专题补充 ================= */
+{bk:'实验专题',ch:3,chName:'电学实验',sec:'E6',secName:'伏安法测电阻',type:'实验',t:'夏梦迪',bv:'BV11XRHYEExW',title:'电学实验伏安法的噩梦！！',min:46,play:807099,star:3,topics:['实验方法'],note:'特批换人：内接外接与分压限流的判断一次讲完，是电学实验的总纲。'},
+{bk:'实验专题',ch:3,chName:'电学实验',sec:'E7',secName:'限流与分压',type:'实验',t:'夏梦迪',bv:'BV1QN4y1v75q',title:'从零吃透限流与分压，所有题型迎刃而解',min:15,play:498071,star:2,topics:['实验方法'],note:'十五分钟专攻一个选择点，适合作为实验课的当堂微课。'},
+{bk:'实验专题',ch:3,chName:'电学实验',sec:'E8',secName:'电表的改装',type:'实验',t:'晴姐',bv:'BV1mLyezKEgY',title:'秒懂电表改装！一套口诀直击核心',min:0,play:139671,star:2,topics:['实验方法'],note:'特批换人：电表改装几乎每年都考，口诀式记忆点比较省课时。'},
+{bk:'实验专题',ch:4,chName:'实验工具',sec:'E9',secName:'游标卡尺与螺旋测微器',type:'实验',t:'夏梦迪',bv:'BV1TN4y1e7ia',title:'一考就错的三分题，三步读法，让你拿下游标卡尺',min:14.3,play:284697,star:1,topics:['实验方法'],note:'读数题丢分最不该，三步读法可以直接给学生当操作卡。'}
+];
+
+/* ============ 常量 ============ */
+const TCOLOR={'黄夫人':'#d97706','晴姐':'#db2777','跳跳学长':'#2563eb','夏梦迪':'#7c3aed','莫荒年':'#059669'};
+const TORDER=['必修第一册','必修第二册','必修第三册','选择性必修第一册','选择性必修第二册','选择性必修第三册','实验专题','初高衔接'];
+const TOPICS=['运动学描述','匀变速直线运动','相互作用与平衡','牛顿定律与动力学','曲线运动与抛体','圆周运动','万有引力与航天','功与能','静电场与电容器','恒定电流','磁场与电磁感应','交变电流与电磁波','动量与碰撞','机械振动与机械波','光学','热学','近代物理','实验方法'];
+const TOPICDESC={
+  '运动学描述':'质点参考系、时间位移、速度加速度、运动图像',
+  '匀变速直线运动':'三个基本公式、自由落体、追及相遇',
+  '相互作用与平衡':'重力弹力、摩擦力、牛三、力的合成分解、共点力平衡',
+  '牛顿定律与动力学':'牛一牛二、板块与传送带、超重失重',
+  '曲线运动与抛体':'曲线运动条件、运动的合成分解、平抛与斜面平抛',
+  '圆周运动':'线速度角速度、向心力、传动、竖直圆与圆盘临界',
+  '万有引力与航天':'开普勒定律、万有引力、卫星与变轨、双星',
+  '功与能':'功与功率、动能定理、机械能守恒',
+  '静电场与电容器':'电荷库仑定律、场强、电势能电势差、电容、带电粒子',
+  '恒定电流':'电流与电阻、串并联、闭合电路欧姆定律、电功与电热',
+  '磁场与电磁感应':'磁感线与磁通量、安培力、洛伦兹力、带电粒子、楞次定律与法拉第定律',
+  '交变电流与电磁波':'交流电四值、变压器、远距离输电、LC 振荡',
+  '动量与碰撞':'动量与冲量、动量定理、动量守恒、弹性碰撞、反冲',
+  '机械振动与机械波':'简谐运动、单摆、受迫振动、波的形成与描述、干涉衍射',
+  '光学':'折射与全反射、双缝干涉与薄膜干涉、衍射与偏振',
+  '热学':'分子动理论、气体实验定律、固体液体、热力学两大定律',
+  '近代物理':'黑体辐射、光电效应、核式结构、玻尔模型、衰变与核反应',
+  '实验方法':'打点计时器、牛二实验、平行四边形定则、电学实验、仪器读数'
+};
+const GAPS=[
+  {bk:'必修第三册',txt:'<b>13.4　电磁波的发现及应用</b>　<b>13.5　能量量子化</b> —— 13.4 未找到独立成节的条目；13.5 与选择性必修三 4.1「黑体辐射」同源，为避免同一视频挂两次，统一归入选必三，本节不重复挂载。'},
+  {bk:'选择性必修第一册',txt:'<b>2.3　简谐运动的回复力和能量</b>　<b>3.3　波的反射、折射和衍射</b>　<b>4.5　光的衍射</b> —— 尚未匹配到独立条目，可后续补。'},
+  {bk:'选择性必修第二册',txt:'<b>第4章　电磁场与电磁波（4.2–4.4）</b>　<b>第5章　传感器</b> —— 五位老师均未成体系录制，属公认冷门章节，建议以教材与实验为主。'},
+  {bk:'选择性必修第三册',txt:'<b>1.3　分子运动速率分布</b>　<b>1.4　分子动能和分子势能</b>　<b>3.3　能量守恒定律</b>　<b>4.5　粒子的波动性</b>　<b>5.5　基本粒子</b> —— 教材篇幅短、考查比重低，暂标缺口。'}
+];
+
+
+/* ============ 补充条目（来自「冠乔好物理」清单，不计入课时统计） ============ */
+const EXTRA=[
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP01',bv:'BV1AU4y1c7r4',title:'目录 & 序言',min:167.2,play:550000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP02',bv:'BV1ML4y1z7Jh',title:'运动的描述（上）',min:184.1,play:80000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP03',bv:'BV1Vb4y187Hw',title:'运动的描述（中）',min:123.9,play:40000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP04',bv:'BV1Eh411b7wa',title:'运动的描述（下）',min:133.5,play:20000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP05',bv:'BV1G3411b7Aq',title:'匀变速直线运动（上）',min:127.7,play:20000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP06',bv:'BV1PL41177Jp',title:'匀变速直线运动（下）',min:159.4,play:50000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP07',bv:'BV19b4y1Y75g',title:'相互作用力：弹力与重力',min:153.9,play:30000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP08',bv:'BV1Uf4y1Z76a',title:'相互作用力：牛顿第三定律',min:62.0,play:20000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP09',bv:'BV1Gt4y147CJ',title:'力的合成与分解 & 共点力平衡',min:71.0,play:30000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP10',bv:'BV1vZ4y1Y7zf',title:'运动和力的关系 & 牛顿第一定律',min:62.5,play:30000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP11',bv:'BV1h94y1Q778',title:'牛顿第二定律 & 力学单位制',min:63.5,play:10000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP12',bv:'BV1BG411n7wD',title:'超失重 & 牛顿第二定律的应用',min:56.8,play:10000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP13',bv:'BV1fe4y1Q7xW',title:'曲线运动 & 运动的合成与分解',min:49.8,play:90000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP14',bv:'BV1Xe4y1D7Y4',title:'平抛运动',min:77.8,play:10000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'book',bk:'必修第一册',group:'读教材系列 · 夏梦迪',gdesc:'15 集，按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；不建议跳集，按 EP01→EP15 看',t:'夏梦迪',tag:'EP15',bv:'BV1he411g7Jk',title:'圆周运动基础 & 矢量叉乘（超纲）',min:78.8,play:30000,topic:'',note:'夏梦迪读教材系列，按教材顺序逐节讲，适合课前把课本过一遍'},
+{kind:'sec',bk:'选择性必修第一册',sec:'3.1',secName:'波的形成',t:'晴姐',tag:'整章串讲',bv:'BV17sk8Y4EnK',title:'两大口诀 + 考点梳理：机械振动与机械波难题',min:20.2,play:500000,topic:'机械振动与机械波',note:'机械波整章的串讲课，与上面 3.1—3.5 各课时配套，适合学完一章后一次性梳理题型与口诀。'},
+{kind:'sec',bk:'选择性必修第二册',sec:'1.2',secName:'磁场对运动电荷的作用力',t:'夏梦迪',tag:'冷门考点',bv:'BV1vrSBYAEnE',title:'霍尔效应：磁流体发电机、电磁流量计同源模型',min:29.1,play:70000,topic:'磁场与电磁感应',note:'霍尔效应在课本上只有一小段，但和磁流体发电机、电磁流量计是同一套模型，考试常以信息题出现。'},
+{kind:'sec',bk:'选择性必修第二册',sec:'1.3',secName:'带电粒子在匀强磁场中的运动',t:'夏梦迪',tag:'压轴野路子',bv:'BV1YSq8YrEmv',title:'正则动量：配速法 + 洛伦兹力分量式，专攻复杂压轴',min:47.0,play:510000,topic:'磁场与电磁感应',note:'配速法与洛伦兹力分量式属于常规解法之外的技巧，只在压轴题卡住时用，基础题不必上。'},
+{kind:'sec',bk:'选择性必修第三册',sec:'3.2',secName:'热力学第一定律',t:'夏梦迪',tag:'热学压轴',bv:'BV1paBLYDEPG',title:'最新热学：气体状态变化 + 热一律综合难题',min:40.5,play:1470000,topic:'热学',note:'气体状态变化与热力学第一定律的综合题是选必三的主要失分点，这条覆盖了常见压轴结构。'},
+{kind:'global',bk:'',t:'晴姐',tag:'考试技巧',bv:'BV1Wf421q7kG',title:'蒙题法：选择题三大技巧',min:9.8,play:520000,topic:'',note:'选择题没有思路时的兜底技巧，考前 10 分钟看一遍，不替代正常复习。'}
+];
+
+function xOn(){
+  if(S.up && S.up!=='all') return false;
+  if(S.type && S.type!=='all') return false;
+  return true;
+}
+function matchExtra(d){
+  if(!xOn()) return false;
+  if(!S.q) return true;
+  const q=S.q.toLowerCase();
+  return (d.t+d.title+d.note+d.tag+(d.secName||'')).toLowerCase().indexOf(q)>=0;
+}
+function xCard(d){
+  const c=TCOLOR[d.t]||'#666';
+  return '<a class="xcard" style="--c:'+c+'" href="https://www.bilibili.com/video/'+d.bv+'" target="_blank" rel="noopener">'+
+    '<span class="xt">'+d.t+'</span><span class="xtag">'+d.tag+'</span>'+
+    '<b>'+d.title+'</b>'+
+    '<span class="xm">'+fmtMin(d.min)+' · '+fmtPlay(d.play)+'播放 · '+d.bv+'</span></a>';
+}
+function xBlock(title,desc,items){
+  if(!items.length) return '';
+  return '<div class="xblock"><div class="xhead"><h4>'+title+'</h4><span>'+desc+'</span></div>'+
+    '<div class="xgrid">'+items.map(xCard).join('')+'</div></div>';
+}
+function xSec(bk,sec){
+  return EXTRA.filter(function(d){ return d.kind==='sec'&&d.bk===bk&&d.sec===sec&&matchExtra(d); });
+}
+function xBook(bk){
+  const arr=EXTRA.filter(function(d){ return d.kind==='book'&&d.bk===bk&&matchExtra(d); });
+  return arr.length? xBlock(arr[0].group, arr[0].gdesc, arr) : '';
+}
+function xTopic(tp){
+  return EXTRA.filter(function(d){ return d.kind==='sec'&&d.topic===tp&&matchExtra(d); });
+}
+function xTail(withBook){
+  const arr=EXTRA.filter(function(d){ return (d.kind==='global'||(withBook&&d.kind==='book'))&&matchExtra(d); });
+  return xBlock('整套课与考试技巧 · 补充','不分课时，按整套或按考场技巧来看', arr);
+}
+function xCount(){
+  const n=EXTRA.filter(matchExtra).length;
+  return n? '　·　补充 '+n+' 条' : '';
+}
+
+/* ============ 状态 ============ */
+const S={view:'sync',type:'all',mode:'prep',q:''};
+
+/* ============ 工具 ============ */
+function fmtPlay(n){
+  if(!n) return '—';
+  if(n>=100000000) return (n/100000000).toFixed(1)+' 亿';
+  if(n>=10000) return Math.round(n/10000)+' 万';
+  return String(n);
+}
+function fmtMin(m){ return m>0 ? m+' 分钟' : '时长未取'; }
+function starStr(s){ return '★'.repeat(s)+'☆'.repeat(3-s); }
+function matchQ(d){
+  if(!S.q) return true;
+  const q=S.q.toLowerCase();
+  return (d.t+d.title+d.secName+d.chName+d.topics.join('')+d.note).toLowerCase().indexOf(q)>=0;
+}
+function matchType(d){
+  if(S.type==='all') return true;
+  if(S.type==='概念') return d.type==='概念';
+  if(S.type==='模型') return d.type==='模型';
+  if(S.type==='习题') return d.type==='习题';
+  if(S.type==='实验') return d.type==='实验';
+  if(S.type==='衔接') return d.type==='衔接';
+  return true;
+}
+function filt(){ return DATA.filter(function(d){ return matchQ(d)&&matchType(d); }); }
+
+/* ============ 卡片 ============ */
+function card(d){
+  const c=TCOLOR[d.t]||'#666';
+  const cls='badge t'+d.type;
+  const searchWord=d.t+' '+d.secName;
+  const act = S.mode==='prep'
+    ? '<a class="btn primary" href="https://www.bilibili.com/video/'+d.bv+'" target="_blank" rel="noopener">打开视频</a>'+
+      '<a class="btn" href="https://search.bilibili.com/all?keyword='+encodeURIComponent(searchWord)+'" target="_blank" rel="noopener">搜索兜底</a>'
+    : '<button class="btn primary" onclick="copyText(\''+searchWord.replace(/'/g,'')+'\',this)">复制搜索词</button>'+
+      '<span class="btn" style="cursor:default">B站搜：'+searchWord+'</span>';
+  return '<article class="card" style="--c:'+c+'">'+
+    '<div class="chead"><span class="teacher">'+d.t+'</span>'+
+    '<span class="'+cls+'">'+d.type+'课</span>'+
+    '<span class="stars">'+starStr(d.star)+'</span></div>'+
+    '<h4>'+d.title+'</h4>'+
+    '<div class="meta"><span>'+fmtMin(d.min)+'</span><span>'+fmtPlay(d.play)+'播放</span><span class="bv">'+d.bv+'</span></div>'+
+    '<p class="note">'+d.note+'</p>'+
+    '<div class="acts">'+act+'</div>'+
+  '</article>';
+}
+function copyText(txt,el){
+  const done=function(){ el.textContent='已复制'; setTimeout(function(){ el.textContent='复制搜索词'; },1200); };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done).catch(function(){ fallback(txt,done); });
+  } else { fallback(txt,done); }
+}
+function fallback(txt,cb){
+  const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand('copy'); cb(); }catch(e){}
+  document.body.removeChild(ta);
+}
+
+/* ============ 同步视图 ============ */
+function renderSync(list){
+  let html='';
+  const duBook=EXTRA.filter(function(d){ return d.kind==='book'&&matchExtra(d); });
+  if(duBook.length){
+    html+='<div class="book" id="du-read"><div class="bookhead"><h2>读教材系列</h2>'+
+          '<span class="tag">夏梦迪 · '+duBook.length+' 集</span></div>'+
+          '<div class="gap" style="margin-left:0">按人教版顺序逐节读课本，覆盖必修一全册与必修二前两章；建议 EP01→EP15 连着看，别跳集。</div>'+
+          '<div class="xgrid" style="margin-bottom:8px">'+duBook.map(xCard).join('')+'</div></div>';
+  }
+  TORDER.forEach(function(bk){
+    const arr=list.filter(function(d){ return d.bk===bk; });
+    if(!arr.length) return;
+    const chs=[];
+    arr.forEach(function(d){ if(chs.indexOf(d.ch)<0) chs.push(d.ch); });
+    chs.sort(function(a,b){ return a-b; });
+    html+='<div class="book" id="bk-'+bk.replace(/\s/g,'')+'">';
+    html+='<div class="bookhead"><h2>'+bk+'</h2><span class="tag">'+arr.length+' 条</span></div>';
+    const gaps=GAPS.filter(function(g){ return g.bk===bk; });
+    gaps.forEach(function(g){ html+='<div class="gap">'+g.txt+'</div>'; });
+    chs.forEach(function(ch){
+      const secs=[];
+      arr.filter(function(d){ return d.ch===ch; }).forEach(function(d){ if(secs.indexOf(d.sec)<0) secs.push(d.sec); });
+      const first=arr.filter(function(d){ return d.ch===ch; })[0];
+      const chName=ch===0?first.chName:(/^\d+$/.test(String(ch))?'第'+ch+'章　'+first.chName:first.chName);
+      html+='<div class="chap" id="ch-'+bk.replace(/\s/g,'')+'-'+ch+'">';
+      html+='<div class="chaphead" onclick="this.parentNode.classList.toggle(\'collapsed\')">'+
+            '<span class="num">'+(ch===0?'·':ch)+'</span><h3>'+chName.replace(/^第\d+章　/,'')+'</h3>'+
+            '<span class="cnt">'+arr.filter(function(d){return d.ch===ch;}).length+' 条</span>'+
+            '<span class="arrow">▾</span></div><div class="chapbody">';
+      secs.forEach(function(sec){
+        const group=arr.filter(function(d){ return d.ch===ch&&d.sec===sec; });
+        const s0=group[0];
+        html+='<div class="secblock"><div class="sechead">'+
+              '<span class="code">'+s0.sec+'</span><span class="name">'+s0.secName+'</span>'+
+              '<span class="meta">'+group.map(function(x){return x.t;}).filter(function(v,i,a){return a.indexOf(v)===i;}).join(' · ')+'</span>'+
+              '</div><div class="cards">'+group.map(card).join('')+'</div>'+
+              xBlock('补充 · 同一课时的加餐', s0.sec+' '+s0.secName+' 的延伸视频', xSec(bk,sec))+'</div>';
+      });
+      html+='</div></div>';
+    });
+    html+='</div>';
+  });
+  html+=xTail(false);
+  return html;
+}
+
+/* ============ 知识点视图 ============ */
+function renderTopic(list){
+  let html='';
+  TOPICS.forEach(function(tp){
+    const arr=list.filter(function(d){ return d.topics[0]===tp; });
+    if(!arr.length) return;
+    const byT={};
+    arr.forEach(function(d){ byT[d.t]=(byT[d.t]||0)+1; });
+    const dist=Object.keys(byT).map(function(k){ return k+' '+byT[k]; }).join(' · ');
+    html+='<div class="book" id="tp-'+tp+'">';
+    html+='<div class="bookhead"><h2>'+tp+'</h2><span class="tag">'+arr.length+' 条　'+dist+'</span></div>';
+    html+='<div class="gap" style="margin-left:0">'+TOPICDESC[tp]+'</div>';
+    html+='<div class="cards">'+arr.map(card).join('')+'</div>';
+    html+=xBlock('补充 · '+tp+' 加餐','同一板块里单独值得看的一条', xTopic(tp));
+    html+='</div>';
+  });
+  html+=xTail(true);
+  return html;
+}
+
+/* ============ 侧栏 ============ */
+function renderSide(list){
+  let h='';
+  if(S.view==='sync'){
+    h+='<h3>教材目录</h3>';
+    const duN=EXTRA.filter(function(d){ return d.kind==='book'&&matchExtra(d); }).length;
+    if(duN) h+='<a class="lv2" onclick="jump(\'du-read\')">读教材系列 <span style="color:#b3ac9e">'+duN+'</span></a>';
+    TORDER.forEach(function(bk){
+      const arr=list.filter(function(d){ return d.bk===bk; });
+      if(!arr.length) return;
+      h+='<h3>'+bk+'</h3>';
+      const chs=[]; arr.forEach(function(d){ if(chs.indexOf(d.ch)<0) chs.push(d.ch); });
+      chs.sort(function(a,b){return a-b;});
+      chs.forEach(function(ch){
+        const f=arr.filter(function(d){ return d.ch===ch; })[0];
+        const name=ch===0?f.chName:/^\d+$/.test(String(ch))?'第'+ch+'章 '+f.chName:f.chName;
+        h+='<a class="lv3" onclick="jump(\'ch-'+bk.replace(/\s/g,'')+'-'+ch+'\')">'+name+'</a>';
+      });
+    });
+  } else {
+    h+='<h3>知识板块</h3>';
+    TOPICS.forEach(function(tp){
+      const n=list.filter(function(d){ return d.topics[0]===tp; }).length;
+      if(!n) return;
+      h+='<a class="lv2" onclick="jump(\'tp-'+tp+'\')">'+tp+' <span style="color:#b3ac9e">'+n+'</span></a>';
+    });
+    h+='<h3>课型说明</h3>';
+    h+='<div style="font-size:11px;color:#8d867a;line-height:1.7;padding:0 8px 10px">概念课由黄夫人承包，模型课由莫荒年承包，习题课由跳跳学长承包，衔接课由晴姐承包，夏梦迪只在标注「特批」的难点上出场。</div>';
+  }
+  return h;
+}
+function jump(id){
+  const el=document.getElementById(id);
+  if(el){ el.scrollIntoView({behavior:'smooth',block:'start'}); }
+}
+
+/* ============ 主渲染 ============ */
+function render(){
+  const list=filt();
+  document.getElementById('side').innerHTML=renderSide(list);
+  document.getElementById('content').innerHTML=
+    list.length ? (S.view==='sync'?renderSync(list):renderTopic(list))
+                : '<div class="empty">没有匹配的条目，换个关键词或切换到「全部课型」试试。</div>';
+  document.getElementById('count').textContent='显示 '+list.length+' / 共 '+DATA.length+' 条'+xCount();
+}
+
+/* ============ 事件 ============ */
+document.getElementById('viewSeg').addEventListener('click',function(e){
+  const b=e.target.closest('button'); if(!b) return;
+  [].forEach.call(this.children,function(x){x.classList.remove('on');});
+  b.classList.add('on'); S.view=b.dataset.v; render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.getElementById('typeSeg').addEventListener('click',function(e){
+  const b=e.target.closest('button'); if(!b) return;
+  [].forEach.call(this.children,function(x){x.classList.remove('on');});
+  b.classList.add('on'); S.type=b.dataset.t; render();
+});
+document.getElementById('q').addEventListener('input',function(e){
+  S.q=e.target.value.trim(); render();
+});
+
+
+/* ============ 方老师讲物理题（预留区） ============ */
+/* 每条格式：
+   {kind:'方法'|'压轴'|'错题', title:'卡片标题', bv:'BV1xxxxxxxxx', min:12.5, topic:'所属知识点', note:'一句话说明'}
+   往里加一条，页面就会自动生成一张卡片。 */
+const MYVIDEOS=[];
+const MY={kind:'all'};
+function myCard(d){
+  const c=d.kind==='方法'?'#2563eb':d.kind==='压轴'?'#b91c1c':'#059669';
+  return '<article class="card" style="--c:'+c+'">'+
+    '<div class="chead"><span class="teacher">'+d.kind+'</span>'+
+    (d.topic?'<span class="badge">'+d.topic+'</span>':'')+
+    '<span class="stars">'+starStr(d.star||2)+'</span></div>'+
+    '<h4>'+d.title+'</h4>'+
+    '<div class="meta"><span>'+fmtMin(d.min)+'</span><span class="bv">'+d.bv+'</span></div>'+
+    (d.note?'<p class="note">'+d.note+'</p>':'')+
+    '<div class="acts"><a class="btn primary" href="https://www.bilibili.com/video/'+d.bv+'" target="_blank" rel="noopener">打开视频</a></div>'+
+  '</article>';
+}
+function renderMy(){
+  const box=document.getElementById('teachBody');
+  const list=MYVIDEOS.filter(function(d){ return MY.kind==='all'||d.kind===MY.kind; });
+  if(!list.length){
+    box.innerHTML='<div class="emptybox">这一栏还空着，共 0 条。<br>'+
+      '在网页源码的 MYVIDEOS 列表里加一条，卡片会自动出现：'+
+      '<div class="tmpl">{kind:”方法”， title:”卡片标题”， bv:”BV1xxxxxxxxx”， min:12.5， topic:”受力分析”， note:”一句话说明”}</div>'+
+      '<div class="mk"><span>方法 · 一类题的通用解法</span><span>压轴 · 大题拆解</span><span>错题 · 易错点复盘</span></div></div>';
+    return;
+  }
+  box.innerHTML='<div class="teachgrid">'+list.map(myCard).join('')+'</div>';
+}
+document.getElementById('mainNav').addEventListener('click',function(e){
+  const b=e.target.closest('button'); if(!b) return;
+  [].forEach.call(this.children,function(x){x.classList.remove('on');});
+  b.classList.add('on');
+  const teach=b.dataset.s==='teach';
+  document.querySelector('main').classList.toggle('hidden',teach);
+  document.getElementById('teach').classList.toggle('on',teach);
+  if(teach) renderMy();
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+document.getElementById('teachSeg').addEventListener('click',function(e){
+  const b=e.target.closest('button'); if(!b) return;
+  [].forEach.call(this.children,function(x){x.classList.remove('on');});
+  b.classList.add('on'); MY.kind=b.dataset.k; renderMy();
+});
+
+render();
+renderMy();
+</script>
 </body>
 </html>
