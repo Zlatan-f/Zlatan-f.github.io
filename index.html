@@ -228,13 +228,18 @@ main.hidden{display:none}
 <section id="teach">
   <div class="teachhead">
     <h2>方老师讲物理题</h2>
-    <p>这一栏留给自己的讲题：一道题一张卡片，按「方法 / 压轴 / 错题」三类归档，点开即在 B 站播放。目前是空的，结构已经搭好，后续往里加内容即可。</p>
+    <p>这里是自己抖音号（方老师有方法）里和物理相关的作品，按「方法 · 真题 · 实验 · 备考 · 资源」五类归档，点开即在抖音播放。账号全部 142 条作品，此处筛出物理相关 56 条；编程、生活类未收录。</p>
   </div>
-  <div class="seg" id="teachSeg" style="margin-top:12px">
-    <button data-k="all" class="on">全部</button>
-    <button data-k="方法">方法</button>
-    <button data-k="压轴">压轴</button>
-    <button data-k="错题">错题</button>
+  <div class="controls" style="margin-top:12px">
+    <div class="seg" id="teachSeg">
+      <button data-k="all" class="on">全部</button>
+      <button data-k="方法">方法</button>
+      <button data-k="真题">真题</button>
+      <button data-k="实验">实验</button>
+      <button data-k="备考">备考</button>
+      <button data-k="资源">资源</button>
+    </div>
+    <span class="count" id="teachCnt"></span>
   </div>
   <div id="teachBody"></div>
 </section>
@@ -778,36 +783,88 @@ document.getElementById('q').addEventListener('input',function(e){
 });
 
 
-/* ============ 方老师讲物理题（预留区） ============ */
-/* 每条格式：
-   {kind:'方法'|'压轴'|'错题', title:'卡片标题', bv:'BV1xxxxxxxxx', min:12.5, topic:'所属知识点', note:'一句话说明'}
-   往里加一条，页面就会自动生成一张卡片。 */
-const MYVIDEOS=[];
+/* ============ 方老师讲物理题 · 抖音作品索引 ============ */
+/* 数据采集：2026-12-25　来源：抖音号 zlatanf（方老师有方法）　账号作品 142 条，此处收物理相关 56 条。
+   后续要加一条，照着抄一行即可：{k:'方法', t:'标题', topic:'知识点', u:'https://www.douyin.com/video/ID', type:'视频'} */
+const MYVIDEOS=[
+{k:'方法',t:'一张图证明匀变速直线运动公式',topic:'运动学',u:'https://www.douyin.com/video/7691248797557475791',type:'视频'},
+{k:'方法',t:'变换参考系解流水追及',topic:'运动学',u:'https://www.douyin.com/video/7690536038532018595',type:'视频'},
+{k:'方法',t:'平均速度公式为什么最好用',topic:'运动学',u:'https://www.douyin.com/video/7671079472892249186',type:'视频'},
+{k:'方法',t:'0v0 模型的新问法',topic:'运动学',u:'https://www.douyin.com/video/7671086412741493864',type:'视频'},
+{k:'方法',t:'物块夹轻弹簧·毛毛虫模型',topic:'力学模型',u:'https://www.douyin.com/video/7664882813121314944',type:'视频'},
+{k:'方法',t:'辅助圆法解动态平衡',topic:'相互作用',u:'https://www.douyin.com/video/7642559819182728616',type:'视频'},
+{k:'方法',t:'等效重力·歪帽法',topic:'静电场',u:'https://www.douyin.com/video/7618064166821947456',type:'视频'},
+{k:'方法',t:'歪帽法前导：为什么会想到这么做',topic:'静电场',u:'https://www.douyin.com/video/7618063921770273891',type:'视频'},
+{k:'方法',t:'等效方法的三处应用',topic:'方法总论',u:'https://www.douyin.com/video/7608047743622110287',type:'视频'},
+{k:'方法',t:'极简正则动量（洛伦兹力分量式）',topic:'磁场',u:'https://www.douyin.com/video/7618894562957850723',type:'视频'},
+{k:'方法',t:'电感切割问题',topic:'电磁感应',u:'https://www.douyin.com/video/7623765254606575092',type:'视频'},
+{k:'方法',t:'极简电磁感应：以电荷量 q 为中介',topic:'电磁感应',u:'https://www.douyin.com/note/7629636914807736448',type:'图文'},
+{k:'方法',t:'列表法解热学题',topic:'热学',u:'https://www.douyin.com/video/7631962614512331874',type:'视频'},
+{k:'方法',t:'图示并联电阻规律',topic:'恒定电流',u:'https://www.douyin.com/video/7629266072282392163',type:'视频'},
+{k:'方法',t:'光等时圆',topic:'光学',u:'https://www.douyin.com/video/7620989791332765327',type:'视频'},
+{k:'方法',t:'双缝干涉条纹间距的简洁证明',topic:'光学',u:'https://www.douyin.com/note/7629278827122298536',type:'图文'},
+{k:'真题',t:'2023 湖北第 10 题：电场偏转快解',topic:'静电场',u:'https://www.douyin.com/video/7615790848315319784',type:'视频'},
+{k:'真题',t:'2025 湖北第 6 题：斜抛运动',topic:'抛体运动',u:'https://www.douyin.com/video/7613180331827271144',type:'视频'},
+{k:'真题',t:'2025 湖北第 7 题：0v0 模型',topic:'力学模型',u:'https://www.douyin.com/video/7611701694339302242',type:'视频'},
+{k:'真题',t:'2025 湖北第 8 题：高压输电与等效电阻',topic:'交变电流',u:'https://www.douyin.com/video/7612116190718716840',type:'视频'},
+{k:'真题',t:'2025 湖北第 9 题：弹簧振子',topic:'机械振动',u:'https://www.douyin.com/video/7612911147302277026',type:'视频'},
+{k:'真题',t:'2025 湖北第 10 题',topic:'综合压轴',u:'https://www.douyin.com/video/7611361607978038004',type:'视频'},
+{k:'实验',t:'打点计时器测自由落体',topic:'力学实验',u:'https://www.douyin.com/video/7695980290867942095',type:'视频'},
+{k:'实验',t:'伽利略归谬法：重物下落之争',topic:'物理学史',u:'https://www.douyin.com/video/7697590168136281443',type:'视频'},
+{k:'实验',t:'运动图像闯关游戏',topic:'运动学',u:'https://www.douyin.com/video/7717270619641674728',type:'视频'},
+{k:'实验',t:'超声波测速题模拟',topic:'运动学',u:'https://www.douyin.com/video/7427022620576517413',type:'视频'},
+{k:'实验',t:'摆线（旋轮线）模拟',topic:'运动学',u:'https://www.douyin.com/video/7621339132921330147',type:'视频'},
+{k:'实验',t:'配速法轨迹模拟',topic:'磁场',u:'https://www.douyin.com/video/7394022388431604992',type:'视频'},
+{k:'实验',t:'洛伦兹力轨迹：不同入射角的粒子',topic:'磁场',u:'https://www.douyin.com/video/7315662141376220456',type:'视频'},
+{k:'实验',t:'磁场模拟',topic:'磁场',u:'https://www.douyin.com/video/7381807363386281231',type:'视频'},
+{k:'实验',t:'质点判定的动画区分',topic:'质点 参考系',u:'https://www.douyin.com/video/7389059643772800308',type:'视频'},
+{k:'实验',t:'力的合成·控制变量法',topic:'相互作用',u:'https://www.douyin.com/video/7376824209613278498',type:'视频'},
+{k:'实验',t:'力的平行四边形法则模拟',topic:'相互作用',u:'https://www.douyin.com/video/7315979236588801280',type:'视频'},
+{k:'实验',t:'并联电阻的几何模拟',topic:'恒定电流',u:'https://www.douyin.com/video/7374338737184050472',type:'视频'},
+{k:'实验',t:'圆周运动与离心运动',topic:'圆周运动',u:'https://www.douyin.com/video/7346033621658078504',type:'视频'},
+{k:'实验',t:'平抛与斜抛的落点对比',topic:'抛体运动',u:'https://www.douyin.com/video/7345658022020042018',type:'视频'},
+{k:'实验',t:'双星系统',topic:'万有引力',u:'https://www.douyin.com/video/7310171519961877796',type:'视频'},
+{k:'实验',t:'重力加速度·蹦床模拟',topic:'牛顿定律',u:'https://www.douyin.com/video/7371986864879832360',type:'视频'},
+{k:'实验',t:'原子弹原理模拟',topic:'近代物理',u:'https://www.douyin.com/video/7325595333331914010',type:'视频'},
+{k:'实验',t:'矿泉水瓶测篮球落点',topic:'原创实验',u:'https://www.douyin.com/video/7530846192705309952',type:'视频'},
+{k:'实验',t:'科技馆里的三个物理实验',topic:'机械与电磁',u:'https://www.douyin.com/video/7535450748876999971',type:'视频'},
+{k:'备考',t:'基础差怎么拿到 50—60 分',topic:'分数规划',u:'https://www.douyin.com/video/7645129480659585960',type:'视频'},
+{k:'备考',t:'物理差生最后阶段怎么冲',topic:'分数规划',u:'https://www.douyin.com/video/7640630940746585576',type:'视频'},
+{k:'备考',t:'差生优先攻的六个板块',topic:'复习顺序',u:'https://www.douyin.com/video/7606586032059231138',type:'视频'},
+{k:'备考',t:'湖北卷的三个特点',topic:'考情分析',u:'https://www.douyin.com/video/7607728583504065908',type:'视频'},
+{k:'备考',t:'高考题为什么像春晚节目单',topic:'命题规律',u:'https://www.douyin.com/video/7613185946276446415',type:'视频'},
+{k:'备考',t:'2026 年命题趋势',topic:'命题趋势',u:'https://www.douyin.com/video/7617665752234046452',type:'视频'},
+{k:'备考',t:'能拿的分先拿到手',topic:'应试策略',u:'https://www.douyin.com/video/7619474272684207784',type:'视频'},
+{k:'备考',t:'高考物理的三重认知',topic:'学习观',u:'https://www.douyin.com/video/7613931804508515810',type:'视频'},
+{k:'备考',t:'物理差生的最后逆袭',topic:'分数规划',u:'https://www.douyin.com/note/7643998561391072143',type:'图文'},
+{k:'备考',t:'人教教材章节格言解读',topic:'教材',u:'https://www.douyin.com/video/7616998701298667840',type:'视频'},
+{k:'资源',t:'B 站高中物理视频索引（说明）',topic:'索引',u:'https://www.douyin.com/video/7720958838211539619',type:'视频'},
+{k:'资源',t:'高中物理六册该跟谁学',topic:'索引',u:'https://www.douyin.com/note/7720446667165666623',type:'图文'},
+{k:'资源',t:'高中物理智能体＋知识库',topic:'工具',u:'https://www.douyin.com/note/7667731242154954216',type:'图文'},
+{k:'资源',t:'如何提取教材里的公式',topic:'工具',u:'https://www.douyin.com/video/7577001149355940224',type:'视频'},
+{k:'资源',t:'用夸克＋Kimi 自动做课件',topic:'工具',u:'https://www.douyin.com/video/7578050591868987496',type:'视频'}
+];
 const MY={kind:'all'};
+
+const MYKIND={'方法':'#2563eb','真题':'#b91c1c','实验':'#0891b2','备考':'#b45309','资源':'#059669'};
 function myCard(d){
-  const c=d.kind==='方法'?'#2563eb':d.kind==='压轴'?'#b91c1c':'#059669';
+  const c=MYKIND[d.k]||'#666';
   return '<article class="card" style="--c:'+c+'">'+
-    '<div class="chead"><span class="teacher">'+d.kind+'</span>'+
-    (d.topic?'<span class="badge">'+d.topic+'</span>':'')+
-    '<span class="stars">'+starStr(d.star||2)+'</span></div>'+
-    '<h4>'+d.title+'</h4>'+
-    '<div class="meta"><span>'+fmtMin(d.min)+'</span><span class="bv">'+d.bv+'</span></div>'+
-    (d.note?'<p class="note">'+d.note+'</p>':'')+
-    '<div class="acts"><a class="btn primary" href="https://www.bilibili.com/video/'+d.bv+'" target="_blank" rel="noopener">打开视频</a></div>'+
+    '<div class="chead"><span class="teacher">'+d.k+'</span><span class="badge">'+d.topic+'</span>'+
+    '<span class="stars">抖音</span></div>'+
+    '<h4>'+d.t+'</h4>'+
+    '<div class="meta"><span>'+d.type+'</span></div>'+
+    '<div class="acts"><a class="btn primary" href="'+d.u+'" target="_blank" rel="noopener">打开抖音</a></div>'+
   '</article>';
 }
 function renderMy(){
   const box=document.getElementById('teachBody');
-  const list=MYVIDEOS.filter(function(d){ return MY.kind==='all'||d.kind===MY.kind; });
-  if(!list.length){
-    box.innerHTML='<div class="emptybox">这一栏还空着，共 0 条。<br>'+
-      '在网页源码的 MYVIDEOS 列表里加一条，卡片会自动出现：'+
-      '<div class="tmpl">{kind:”方法”， title:”卡片标题”， bv:”BV1xxxxxxxxx”， min:12.5， topic:”受力分析”， note:”一句话说明”}</div>'+
-      '<div class="mk"><span>方法 · 一类题的通用解法</span><span>压轴 · 大题拆解</span><span>错题 · 易错点复盘</span></div></div>';
-    return;
-  }
+  const list=MYVIDEOS.filter(function(d){ return MY.kind==='all'||d.k===MY.kind; });
+  const cnt=document.getElementById('teachCnt');
+  if(cnt) cnt.textContent='显示 '+list.length+' / 共 '+MYVIDEOS.length+' 条';
   box.innerHTML='<div class="teachgrid">'+list.map(myCard).join('')+'</div>';
 }
+
 document.getElementById('mainNav').addEventListener('click',function(e){
   const b=e.target.closest('button'); if(!b) return;
   [].forEach.call(this.children,function(x){x.classList.remove('on');});
