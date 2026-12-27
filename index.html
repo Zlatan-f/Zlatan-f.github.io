@@ -186,12 +186,43 @@ main.hidden{display:none}
 .mk{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .mk span{font-size:11.5px;color:var(--ink3);background:#ece8df;border-radius:20px;padding:3px 11px}
 
+/* ============ 留言板与流量计数 ============ */
+.toplink.alt{background:#1f6b57}
+.toplink.alt:hover{background:#2a8269}
+#board{max-width:900px;margin:40px auto 0;padding:0 24px}
+.boardhead{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.boardhead h2{font-size:16px;margin:0;font-weight:700;letter-spacing:.02em}
+.hit{margin-left:auto;font-size:11.5px;color:var(--ink3);white-space:nowrap}
+.hit b{color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums}
+.boardtip{font-size:12px;color:var(--ink2);line-height:1.85;margin:10px 0 12px}
+.boardtip em{color:#b91c1c;font-style:normal}
+.boardform{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.boardform input,.boardform textarea{
+  width:100%;border:1px solid var(--line);border-radius:7px;padding:7px 10px;
+  font-family:inherit;font-size:13px;color:var(--ink);background:#fffdf9;outline:none;
+  margin-bottom:8px;line-height:1.7;
+}
+.boardform textarea{min-height:92px;resize:vertical}
+.boardform input:focus,.boardform textarea:focus{border-color:#c9bfa9}
+.boardrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.boardcnt{font-size:11px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.boardrow .btn{margin-left:auto}
+.boardrow .btn:disabled{opacity:.55;cursor:default}
+.mtip{font-size:11.5px;color:#8a6d2f;margin:6px 0 0;min-height:16px}
+.mlist{margin:14px 0 0}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin-bottom:8px}
+.msghead{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+.msghead b{font-size:12.5px;color:#7a5a2e;font-weight:700}
+.msghead span{font-size:10.5px;color:var(--ink3);margin-left:auto}
+.msg p{margin:0;font-size:13px;line-height:1.65;white-space:pre-wrap;word-break:break-word}
+
 @media(max-width:860px){
   aside#side{display:none}
   #content{padding:14px 14px 50px}
   .secblock{padding-left:14px}
   .gap{margin-left:14px}
   #q{max-width:none;flex-basis:100%}
+  #board{padding:0 14px;margin-top:28px}
 }
 </style>
 </head>
@@ -202,6 +233,7 @@ main.hidden{display:none}
     <h1>方老师有方法</h1>
     <span class="sub">高中物理 · 六册名师视频索引 与 方老师讲题</span>
     <a class="toplink" href="https://gaokao-ten-years.app.workbuddy.host/?sharecode=TOX2B7BBSW" target="_blank" rel="noopener">十一年高考真题汇编 ↗</a>
+    <a class="toplink alt" href="#board" id="boardLink">留言板</a>
     <div class="seg" id="mainNav">
       <button data-s="index" class="on">视频索引</button>
       <button data-s="teach">方老师讲物理题</button>
@@ -248,6 +280,26 @@ main.hidden{display:none}
   <aside id="side"></aside>
   <section id="content"></section>
 </main>
+
+<section id="board">
+  <div class="boardhead">
+    <h2>留言板</h2>
+    <span class="hit" id="hitBox">累计访问　<b>—</b></span>
+  </div>
+  <p class="boardtip">
+    想问什么、想看哪一节、发现哪条视频放不了，都可以写在这里。留言会<b>公开显示</b>，请不要填写手机号、住址、班级姓名等个人信息。<em>请文明用语，看到不合适的留言会删除。</em>
+  </p>
+  <div class="boardform">
+    <input id="mName" maxlength="12" placeholder="怎么称呼你（不填默认「同学」）">
+    <textarea id="mText" maxlength="500" placeholder="写点什么……例如：3.4 力的合成那节想要一道例题讲解"></textarea>
+    <div class="boardrow">
+      <span class="boardcnt" id="mCount">0 / 500</span>
+      <button class="btn primary" id="mSend">发布留言</button>
+    </div>
+    <p class="mtip" id="mTip"></p>
+  </div>
+  <div class="mlist" id="mList"></div>
+</section>
 
 <footer>
   <b>方老师有方法</b>　高中物理 · 视频索引 + 讲题空间　｜　<b>索引数据采集：2026-12-18</b>，全部条目来自 B 站官方账号投稿，BV 号与标题经接口核验；播放量取自同日数据，仅作热度参考。
@@ -881,8 +933,106 @@ document.getElementById('teachSeg').addEventListener('click',function(e){
   b.classList.add('on'); MY.kind=b.dataset.k; renderMy();
 });
 
+/* ============ 流量计数与留言板 ============ */
+/* 接通真实后端只改这两行：Supabase 项目 URL 与 anon public key。
+   留空时页面不会报错，只显示「待接通」。 */
+const CFG={
+  url:'https://lwuguopoglhzmsumhwnq.supabase.co',
+  key:'sb_publishable_mRELYi93FlWUxFh-lyoRxA_kjUq4o-L',
+  hit:'visit_log',
+  msg:'msg'
+};
+function sbOk(){ return CFG.url.indexOf('http')===0 && CFG.key.length>20; }
+function sbH(extra){
+  const h={apikey:CFG.key,Authorization:'Bearer '+CFG.key,'Content-Type':'application/json'};
+  if(extra) for(const k in extra) h[k]=extra[k];
+  return h;
+}
+function esc(t){
+  return String(t==null?'':t).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function fmtTime(iso){
+  if(!iso) return '';
+  const d=new Date(iso); if(isNaN(d.getTime())) return '';
+  const p=function(n){ return n<10?'0'+n:''+n; };
+  return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes());
+}
+async function countHit(){
+  const box=document.getElementById('hitBox');
+  if(!sbOk()){ box.innerHTML='累计访问　<b>—</b>　待接通'; return; }
+  let first=true;
+  try{ first=!sessionStorage.getItem('f_hit'); }catch(e){ first=true; }
+  try{
+    if(first){
+      try{ sessionStorage.setItem('f_hit','1'); }catch(e){}
+      await fetch(CFG.url+'/rest/v1/'+CFG.hit,{method:'POST',headers:sbH({'Prefer':'return=minimal'}),body:'{}'});
+    }
+    const r=await fetch(CFG.url+'/rest/v1/'+CFG.hit+'?select=id&limit=1',{headers:sbH({'Prefer':'count=exact'}),cache:'no-store'});
+    const cr=r.headers.get('content-range')||'';
+    const n=parseInt((cr.split('/')[1]||''),10);
+    box.innerHTML='累计访问　<b>'+(isNaN(n)?'—':n.toLocaleString())+'</b>　次';
+  }catch(e){ box.innerHTML='累计访问　<b>—</b>　连接失败'; }
+}
+async function loadMsgs(){
+  const box=document.getElementById('mList');
+  if(!sbOk()){
+    box.innerHTML='<div class="mempty">留言板正在接通云端，暂时还不能发布。如需提问，可以先通过抖音私信联系方老师。</div>';
+    return;
+  }
+  try{
+    const r=await fetch(CFG.url+'/rest/v1/'+CFG.msg+'?select=name,body,at&order=at.desc&limit=80',{headers:sbH(),cache:'no-store'});
+    const arr=await r.json();
+    if(!Array.isArray(arr)||!arr.length){ box.innerHTML='<div class="mempty">还没有留言，来做第一个。</div>'; return; }
+    box.innerHTML=arr.map(function(m){
+      return '<div class="msg"><div class="msghead"><b>'+esc(m.name||'同学')+'</b><span>'+fmtTime(m.at)+'</span></div><p>'+esc(m.body)+'</p></div>';
+    }).join('');
+  }catch(e){ box.innerHTML='<div class="mempty">留言加载失败，请稍后刷新重试。</div>'; }
+}
+async function sendMsg(){
+  const btn=document.getElementById('mSend');
+  const tip=document.getElementById('mTip');
+  const nameEl=document.getElementById('mName');
+  const textEl=document.getElementById('mText');
+  const body=(textEl.value||'').trim();
+  if(!sbOk()){ tip.textContent='留言板尚未接通云端，暂时无法发布。'; return; }
+  if(body.length<2){ tip.textContent='至少写 2 个字。'; return; }
+  if(body.length>500){ tip.textContent='最多 500 字，可以分两条发。'; return; }
+  let last=0;
+  try{ last=parseInt(localStorage.getItem('f_msg_at')||'0',10)||0; }catch(e){}
+  if(Date.now()-last<60000){ tip.textContent='刚发过一条，请 1 分钟后再发。'; return; }
+  btn.disabled=true; btn.textContent='发布中…'; tip.textContent='';
+  try{
+    const r=await fetch(CFG.url+'/rest/v1/'+CFG.msg,{
+      method:'POST',
+      headers:sbH({'Prefer':'return=minimal'}),
+      body:JSON.stringify({name:((nameEl.value||'').trim().slice(0,12)||'同学'),body:body})
+    });
+    if(!r.ok){ throw new Error((await r.text()).slice(0,120)); }
+    try{ localStorage.setItem('f_msg_at',String(Date.now())); }catch(e){}
+    textEl.value=''; document.getElementById('mCount').textContent='0 / 500';
+    tip.textContent='已发布，谢谢你的留言。';
+    await loadMsgs();
+  }catch(e){ tip.textContent='发布失败：'+(e.message||'网络异常'); }
+  btn.disabled=false; btn.textContent='发布留言';
+}
+document.getElementById('boardLink').addEventListener('click',function(e){
+  e.preventDefault();
+  document.getElementById('board').scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('mText').addEventListener('input',function(){
+  document.getElementById('mCount').textContent=this.value.length+' / 500';
+});
+document.getElementById('mSend').addEventListener('click',sendMsg);
+document.getElementById('mText').addEventListener('keydown',function(e){
+  if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)) sendMsg();
+});
+
 render();
 renderMy();
+countHit();
+loadMsgs();
 </script>
 </body>
 </html>
